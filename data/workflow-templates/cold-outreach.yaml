@@ -1,0 +1,21 @@
+id: cold-outreach
+name: "Cold Email Campaign"
+source_workflow: cold-email-campaign
+execution: manual
+steps:
+  - order: 1
+    prompt_ref: BV-010
+    title: "Email Drip — Nurture"
+    human_review: true
+  - order: 2
+    prompt_ref: BV-090
+    title: "Email Drip — Price Objections"
+    human_review: true
+  - order: 3
+    prompt_ref: BV-200
+    title: "Drip Sequence — Cold Lead Nurture"
+    human_review: true
+  - order: 4
+    prompt_ref: BV-277
+    title: "Email Sequence — Lead Nurture"
+    human_review: true

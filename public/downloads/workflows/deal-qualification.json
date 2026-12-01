@@ -1,0 +1,28 @@
+{
+  "id": "deal-qualification",
+  "title": "Deal Qualification Stack",
+  "source_workflow": "deal-qualification",
+  "execution": "manual",
+  "steps": [
+    {
+      "order": 1,
+      "prompt_id": "BV-091"
+    },
+    {
+      "order": 2,
+      "prompt_id": "BV-093"
+    },
+    {
+      "order": 3,
+      "prompt_id": "BV-133"
+    },
+    {
+      "order": 4,
+      "prompt_id": "BV-053"
+    },
+    {
+      "order": 5,
+      "prompt_id": "BV-288"
+    }
+  ]
+}

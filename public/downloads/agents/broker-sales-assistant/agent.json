@@ -1,0 +1,27 @@
+{
+  "id": "broker-sales-assistant",
+  "title": "Broker Sales Assistant",
+  "mission": "Draft prospecting and follow-up communications around verified offers.",
+  "inputs": [
+    "Audience and permission context",
+    "Offer and product facts",
+    "Brand voice and desired next action"
+  ],
+  "steps": [
+    "Choose the relevant audience and communication channel",
+    "Draft relevant outreach with a clear next step",
+    "Adapt tone without pressure or misleading claims",
+    "Produce a follow-up schedule for manual use"
+  ],
+  "prompt_refs": [
+    "LB-002",
+    "LB-003",
+    "BV-094",
+    "LB-022"
+  ],
+  "output": "Outreach copy, follow-up sequence and messaging rationale.",
+  "execution": "manual",
+  "permitted_tools": [],
+  "external_actions": false,
+  "boundaries": "Use authorized, redacted information. Distinguish verified facts, assumptions and unknowns. Do not invent provider terms, earnings, approvals, testimonials or source data. Do not take external actions without explicit permission."
+}

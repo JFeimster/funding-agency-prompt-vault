@@ -1,0 +1,21 @@
+id: renewal-campaign
+name: "Client Renewal Stack"
+source_workflow: client-renewal
+execution: manual
+steps:
+  - order: 1
+    prompt_ref: BV-028
+    title: "Payback Clarity — Post-Funding Care"
+    human_review: true
+  - order: 2
+    prompt_ref: BV-195
+    title: "Milestone Message — Client Journey"
+    human_review: true
+  - order: 3
+    prompt_ref: BV-247
+    title: "Reply Script — Re-Funding"
+    human_review: true
+  - order: 4
+    prompt_ref: BV-272
+    title: "Thank You — Appreciation"
+    human_review: true

@@ -1,0 +1,28 @@
+{
+  "id": "referral-onboarding",
+  "title": "Referral Partner Stack",
+  "source_workflow": "referral-partner",
+  "execution": "manual",
+  "steps": [
+    {
+      "order": 1,
+      "prompt_id": "BV-043"
+    },
+    {
+      "order": 2,
+      "prompt_id": "BV-055"
+    },
+    {
+      "order": 3,
+      "prompt_id": "BV-215"
+    },
+    {
+      "order": 4,
+      "prompt_id": "BV-042"
+    },
+    {
+      "order": 5,
+      "prompt_id": "BV-220"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+id: referral-onboarding
+name: "Referral Partner Stack"
+source_workflow: referral-partner
+execution: manual
+steps:
+  - order: 1
+    prompt_ref: BV-043
+    title: "Power Partners"
+    human_review: true
+  - order: 2
+    prompt_ref: BV-055
+    title: "CPA Pitch — Referral Tie-In"
+    human_review: true
+  - order: 3
+    prompt_ref: BV-215
+    title: "Educate Partners"
+    human_review: true
+  - order: 4
+    prompt_ref: BV-042
+    title: "Team Expansion"
+    human_review: true
+  - order: 5
+    prompt_ref: BV-220
+    title: "Referral Army"
+    human_review: true

@@ -1,0 +1,25 @@
+id: content-production
+name: "Content Production Stack"
+source_workflow: content-production
+execution: manual
+steps:
+  - order: 1
+    prompt_ref: BV-204
+    title: "Idea Generation — Lead Magnets"
+    human_review: true
+  - order: 2
+    prompt_ref: BV-101
+    title: "Content Calendar — Digital Campaigns"
+    human_review: true
+  - order: 3
+    prompt_ref: BV-127
+    title: "Recurring Generator — AI Content"
+    human_review: true
+  - order: 4
+    prompt_ref: BV-129
+    title: "Carousel Series — RBF Education"
+    human_review: true
+  - order: 5
+    prompt_ref: BV-125
+    title: "Poll Prompt — Engagement Tool"
+    human_review: true

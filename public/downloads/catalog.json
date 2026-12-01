@@ -1,0 +1,1490 @@
+[
+  {
+    "id": "funding-strategist",
+    "title": "Funding Strategist",
+    "category": "agents",
+    "description": "Prepare a defensible capital plan and compare verified financing options.",
+    "files": [
+      {
+        "label": "Instructions",
+        "url": "/downloads/agents/funding-strategist/AGENT.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/agents/funding-strategist/agent.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/agents/funding-strategist/agent.yaml"
+      }
+    ]
+  },
+  {
+    "id": "broker-sales-assistant",
+    "title": "Broker Sales Assistant",
+    "category": "agents",
+    "description": "Draft prospecting and follow-up communications around verified offers.",
+    "files": [
+      {
+        "label": "Instructions",
+        "url": "/downloads/agents/broker-sales-assistant/AGENT.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/agents/broker-sales-assistant/agent.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/agents/broker-sales-assistant/agent.yaml"
+      }
+    ]
+  },
+  {
+    "id": "deal-qualification-agent",
+    "title": "Deal Qualification Assistant",
+    "category": "agents",
+    "description": "Organize discovery and prepare a preliminary file without deciding credit eligibility.",
+    "files": [
+      {
+        "label": "Instructions",
+        "url": "/downloads/agents/deal-qualification-agent/AGENT.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/agents/deal-qualification-agent/agent.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/agents/deal-qualification-agent/agent.yaml"
+      }
+    ]
+  },
+  {
+    "id": "referral-development-agent",
+    "title": "Referral Development Agent",
+    "category": "agents",
+    "description": "Plan and support referral partner relationships.",
+    "files": [
+      {
+        "label": "Instructions",
+        "url": "/downloads/agents/referral-development-agent/AGENT.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/agents/referral-development-agent/agent.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/agents/referral-development-agent/agent.yaml"
+      }
+    ]
+  },
+  {
+    "id": "funding-agency-marketer",
+    "title": "Funding Agency Marketer",
+    "category": "agents",
+    "description": "Produce useful, accurate educational marketing assets.",
+    "files": [
+      {
+        "label": "Instructions",
+        "url": "/downloads/agents/funding-agency-marketer/AGENT.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/agents/funding-agency-marketer/agent.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/agents/funding-agency-marketer/agent.yaml"
+      }
+    ]
+  },
+  {
+    "id": "compliance-assistant",
+    "title": "Responsible Funding Communications Assistant",
+    "category": "agents",
+    "description": "Identify potentially misleading or unsupported communications for human review.",
+    "files": [
+      {
+        "label": "Instructions",
+        "url": "/downloads/agents/compliance-assistant/AGENT.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/agents/compliance-assistant/agent.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/agents/compliance-assistant/agent.yaml"
+      }
+    ]
+  },
+  {
+    "id": "finops-assistant",
+    "title": "FinOps Assistant",
+    "category": "agents",
+    "description": "Prepare operational cash-flow and financial analysis using supplied records.",
+    "files": [
+      {
+        "label": "Instructions",
+        "url": "/downloads/agents/finops-assistant/AGENT.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/agents/finops-assistant/agent.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/agents/finops-assistant/agent.yaml"
+      }
+    ]
+  },
+  {
+    "id": "funding-readiness",
+    "title": "Funding Readiness",
+    "category": "skills",
+    "description": "Prepare a funding-readiness checklist.",
+    "files": [
+      {
+        "label": "SKILL.md",
+        "url": "/downloads/skills/funding-readiness/SKILL.md"
+      },
+      {
+        "label": "README",
+        "url": "/downloads/skills/funding-readiness/README.md"
+      },
+      {
+        "label": "References",
+        "url": "/downloads/skills/funding-readiness/references/prompt-references.md"
+      },
+      {
+        "label": "Example",
+        "url": "/downloads/skills/funding-readiness/examples/example.md"
+      }
+    ]
+  },
+  {
+    "id": "deal-qualification",
+    "title": "Deal Qualification",
+    "category": "skills",
+    "description": "Gather discovery facts and organize an intake file.",
+    "files": [
+      {
+        "label": "SKILL.md",
+        "url": "/downloads/skills/deal-qualification/SKILL.md"
+      },
+      {
+        "label": "README",
+        "url": "/downloads/skills/deal-qualification/README.md"
+      },
+      {
+        "label": "References",
+        "url": "/downloads/skills/deal-qualification/references/prompt-references.md"
+      },
+      {
+        "label": "Example",
+        "url": "/downloads/skills/deal-qualification/examples/example.md"
+      }
+    ]
+  },
+  {
+    "id": "lender-matching",
+    "title": "Lender Research and Comparison",
+    "category": "skills",
+    "description": "Compare documented product features and identify questions; no eligibility decisions.",
+    "files": [
+      {
+        "label": "SKILL.md",
+        "url": "/downloads/skills/lender-matching/SKILL.md"
+      },
+      {
+        "label": "README",
+        "url": "/downloads/skills/lender-matching/README.md"
+      },
+      {
+        "label": "References",
+        "url": "/downloads/skills/lender-matching/references/prompt-references.md"
+      },
+      {
+        "label": "Example",
+        "url": "/downloads/skills/lender-matching/examples/example.md"
+      }
+    ]
+  },
+  {
+    "id": "referral-development",
+    "title": "Referral Development",
+    "category": "skills",
+    "description": "Create an actionable referral partner development plan.",
+    "files": [
+      {
+        "label": "SKILL.md",
+        "url": "/downloads/skills/referral-development/SKILL.md"
+      },
+      {
+        "label": "README",
+        "url": "/downloads/skills/referral-development/README.md"
+      },
+      {
+        "label": "References",
+        "url": "/downloads/skills/referral-development/references/prompt-references.md"
+      },
+      {
+        "label": "Example",
+        "url": "/downloads/skills/referral-development/examples/example.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-objections",
+    "title": "Funding Objections",
+    "category": "skills",
+    "description": "Draft factual responses to common financing questions.",
+    "files": [
+      {
+        "label": "SKILL.md",
+        "url": "/downloads/skills/funding-objections/SKILL.md"
+      },
+      {
+        "label": "README",
+        "url": "/downloads/skills/funding-objections/README.md"
+      },
+      {
+        "label": "References",
+        "url": "/downloads/skills/funding-objections/references/prompt-references.md"
+      },
+      {
+        "label": "Example",
+        "url": "/downloads/skills/funding-objections/examples/example.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-content",
+    "title": "Funding Content",
+    "category": "skills",
+    "description": "Produce educational content with accurate claims.",
+    "files": [
+      {
+        "label": "SKILL.md",
+        "url": "/downloads/skills/funding-content/SKILL.md"
+      },
+      {
+        "label": "README",
+        "url": "/downloads/skills/funding-content/README.md"
+      },
+      {
+        "label": "References",
+        "url": "/downloads/skills/funding-content/references/prompt-references.md"
+      },
+      {
+        "label": "Example",
+        "url": "/downloads/skills/funding-content/examples/example.md"
+      }
+    ]
+  },
+  {
+    "id": "broker-follow-up",
+    "title": "Broker Follow-Up",
+    "category": "skills",
+    "description": "Create a manual follow-up schedule and messages.",
+    "files": [
+      {
+        "label": "SKILL.md",
+        "url": "/downloads/skills/broker-follow-up/SKILL.md"
+      },
+      {
+        "label": "README",
+        "url": "/downloads/skills/broker-follow-up/README.md"
+      },
+      {
+        "label": "References",
+        "url": "/downloads/skills/broker-follow-up/references/prompt-references.md"
+      },
+      {
+        "label": "Example",
+        "url": "/downloads/skills/broker-follow-up/examples/example.md"
+      }
+    ]
+  },
+  {
+    "id": "business-credit",
+    "title": "Business Credit Foundations",
+    "category": "skills",
+    "description": "Organize business credit building research and tasks.",
+    "files": [
+      {
+        "label": "SKILL.md",
+        "url": "/downloads/skills/business-credit/SKILL.md"
+      },
+      {
+        "label": "README",
+        "url": "/downloads/skills/business-credit/README.md"
+      },
+      {
+        "label": "References",
+        "url": "/downloads/skills/business-credit/references/prompt-references.md"
+      },
+      {
+        "label": "Example",
+        "url": "/downloads/skills/business-credit/examples/example.md"
+      }
+    ]
+  },
+  {
+    "id": "acquisition-analysis",
+    "title": "Acquisition Financing Preparation",
+    "category": "skills",
+    "description": "Organize acquisition funding assumptions for further diligence.",
+    "files": [
+      {
+        "label": "SKILL.md",
+        "url": "/downloads/skills/acquisition-analysis/SKILL.md"
+      },
+      {
+        "label": "README",
+        "url": "/downloads/skills/acquisition-analysis/README.md"
+      },
+      {
+        "label": "References",
+        "url": "/downloads/skills/acquisition-analysis/references/prompt-references.md"
+      },
+      {
+        "label": "Example",
+        "url": "/downloads/skills/acquisition-analysis/examples/example.md"
+      }
+    ]
+  },
+  {
+    "id": "financial-analysis",
+    "title": "Financial Analysis",
+    "category": "skills",
+    "description": "Summarize supplied financial information and cash flow.",
+    "files": [
+      {
+        "label": "SKILL.md",
+        "url": "/downloads/skills/financial-analysis/SKILL.md"
+      },
+      {
+        "label": "README",
+        "url": "/downloads/skills/financial-analysis/README.md"
+      },
+      {
+        "label": "References",
+        "url": "/downloads/skills/financial-analysis/references/prompt-references.md"
+      },
+      {
+        "label": "Example",
+        "url": "/downloads/skills/financial-analysis/examples/example.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-agency-master-prompt",
+    "title": "Funding Agency Master Prompt",
+    "category": "master-prompts",
+    "description": "Funding Agency Master Prompt",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/master-prompts/funding-agency-master-prompt.md"
+      }
+    ]
+  },
+  {
+    "id": "loan-broker-master-prompt",
+    "title": "Loan Broker Master Prompt",
+    "category": "master-prompts",
+    "description": "Loan Broker Master Prompt",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/master-prompts/loan-broker-master-prompt.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-strategist-master-prompt",
+    "title": "Funding Strategist Master Prompt",
+    "category": "master-prompts",
+    "description": "Funding Strategist Master Prompt",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/master-prompts/funding-strategist-master-prompt.md"
+      }
+    ]
+  },
+  {
+    "id": "agency-marketing-master-prompt",
+    "title": "Agency Marketing Master Prompt",
+    "category": "master-prompts",
+    "description": "Agency Marketing Master Prompt",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/master-prompts/agency-marketing-master-prompt.md"
+      }
+    ]
+  },
+  {
+    "id": "referral-development-master-prompt",
+    "title": "Referral Development Master Prompt",
+    "category": "master-prompts",
+    "description": "Referral Development Master Prompt",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/master-prompts/referral-development-master-prompt.md"
+      }
+    ]
+  },
+  {
+    "id": "business-credit-master-prompt",
+    "title": "Business Credit Master Prompt",
+    "category": "master-prompts",
+    "description": "Business Credit Master Prompt",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/master-prompts/business-credit-master-prompt.md"
+      }
+    ]
+  },
+  {
+    "id": "acquisition-financing-master-prompt",
+    "title": "Acquisition Financing Master Prompt",
+    "category": "master-prompts",
+    "description": "Acquisition Financing Master Prompt",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/master-prompts/acquisition-financing-master-prompt.md"
+      }
+    ]
+  },
+  {
+    "id": "finops-master-prompt",
+    "title": "FinOps Master Prompt",
+    "category": "master-prompts",
+    "description": "FinOps Master Prompt",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/master-prompts/finops-master-prompt.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-agency-AGENTS",
+    "title": "Funding Agency AGENTS.md",
+    "category": "system-instructions",
+    "description": "Funding Agency AGENTS.md",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/system-instructions/funding-agency-AGENTS.md"
+      }
+    ]
+  },
+  {
+    "id": "broker-assistant-AGENTS",
+    "title": "Broker Assistant AGENTS.md",
+    "category": "system-instructions",
+    "description": "Broker Assistant AGENTS.md",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/system-instructions/broker-assistant-AGENTS.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-agency-CLAUDE",
+    "title": "Funding Agency CLAUDE.md",
+    "category": "system-instructions",
+    "description": "Funding Agency CLAUDE.md",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/system-instructions/funding-agency-CLAUDE.md"
+      }
+    ]
+  },
+  {
+    "id": "agency-project-instructions",
+    "title": "Agency Project Instructions",
+    "category": "system-instructions",
+    "description": "Agency Project Instructions",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/system-instructions/agency-project-instructions.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-content-instructions",
+    "title": "Funding Content Instructions",
+    "category": "system-instructions",
+    "description": "Funding Content Instructions",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/system-instructions/funding-content-instructions.md"
+      }
+    ]
+  },
+  {
+    "id": "broker-editorial-voice",
+    "title": "Broker Editorial Voice",
+    "category": "system-instructions",
+    "description": "Broker Editorial Voice",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/system-instructions/broker-editorial-voice.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-compliance-instructions",
+    "title": "Responsible Funding Instructions",
+    "category": "system-instructions",
+    "description": "Responsible Funding Instructions",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/system-instructions/funding-compliance-instructions.md"
+      }
+    ]
+  },
+  {
+    "id": "alternative-finance-glossary",
+    "title": "Alternative Finance Glossary",
+    "category": "knowledge-packs",
+    "description": "Alternative Finance Glossary",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/knowledge-packs/alternative-finance-glossary.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-product-reference",
+    "title": "Funding Product Reference",
+    "category": "knowledge-packs",
+    "description": "Funding Product Reference",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/knowledge-packs/funding-product-reference.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-readiness-framework",
+    "title": "Funding Readiness Framework",
+    "category": "knowledge-packs",
+    "description": "Funding Readiness Framework",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/knowledge-packs/funding-readiness-framework.md"
+      }
+    ]
+  },
+  {
+    "id": "borrower-document-checklist",
+    "title": "Borrower Document Checklist",
+    "category": "knowledge-packs",
+    "description": "Borrower Document Checklist",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/knowledge-packs/borrower-document-checklist.md"
+      }
+    ]
+  },
+  {
+    "id": "agency-operating-models",
+    "title": "Agency Operating Models",
+    "category": "knowledge-packs",
+    "description": "Agency Operating Models",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/knowledge-packs/agency-operating-models.md"
+      }
+    ]
+  },
+  {
+    "id": "referral-partner-framework",
+    "title": "Referral Partner Framework",
+    "category": "knowledge-packs",
+    "description": "Referral Partner Framework",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/knowledge-packs/referral-partner-framework.md"
+      }
+    ]
+  },
+  {
+    "id": "business-credit-foundations",
+    "title": "Business Credit Foundations",
+    "category": "knowledge-packs",
+    "description": "Business Credit Foundations",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/knowledge-packs/business-credit-foundations.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-agency-sales-process",
+    "title": "Funding Agency Sales Process",
+    "category": "knowledge-packs",
+    "description": "Funding Agency Sales Process",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/knowledge-packs/funding-agency-sales-process.md"
+      }
+    ]
+  },
+  {
+    "id": "ai-funding-agency-handbook",
+    "title": "AI Funding Agency Handbook",
+    "category": "knowledge-packs",
+    "description": "AI Funding Agency Handbook",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/knowledge-packs/ai-funding-agency-handbook.md"
+      }
+    ]
+  },
+  {
+    "id": "agency-launch",
+    "title": "Agency Launch Stack",
+    "category": "workflows",
+    "description": "Manual, reusable prompt sequence.",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/workflows/agency-launch.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/workflows/agency-launch.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/workflows/agency-launch.yaml"
+      }
+    ]
+  },
+  {
+    "id": "lead-to-funded",
+    "title": "Lead-to-Funded Stack",
+    "category": "workflows",
+    "description": "Manual, reusable prompt sequence.",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/workflows/lead-to-funded.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/workflows/lead-to-funded.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/workflows/lead-to-funded.yaml"
+      }
+    ]
+  },
+  {
+    "id": "cold-outreach",
+    "title": "Cold Email Campaign",
+    "category": "workflows",
+    "description": "Manual, reusable prompt sequence.",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/workflows/cold-outreach.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/workflows/cold-outreach.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/workflows/cold-outreach.yaml"
+      }
+    ]
+  },
+  {
+    "id": "referral-onboarding",
+    "title": "Referral Partner Stack",
+    "category": "workflows",
+    "description": "Manual, reusable prompt sequence.",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/workflows/referral-onboarding.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/workflows/referral-onboarding.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/workflows/referral-onboarding.yaml"
+      }
+    ]
+  },
+  {
+    "id": "deal-qualification",
+    "title": "Deal Qualification Stack",
+    "category": "workflows",
+    "description": "Manual, reusable prompt sequence.",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/workflows/deal-qualification.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/workflows/deal-qualification.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/workflows/deal-qualification.yaml"
+      }
+    ]
+  },
+  {
+    "id": "funding-readiness",
+    "title": "Business funding preparation workflow",
+    "category": "workflows",
+    "description": "Manual, reusable prompt sequence.",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/workflows/funding-readiness.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/workflows/funding-readiness.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/workflows/funding-readiness.yaml"
+      }
+    ]
+  },
+  {
+    "id": "renewal-campaign",
+    "title": "Client Renewal Stack",
+    "category": "workflows",
+    "description": "Manual, reusable prompt sequence.",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/workflows/renewal-campaign.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/workflows/renewal-campaign.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/workflows/renewal-campaign.yaml"
+      }
+    ]
+  },
+  {
+    "id": "content-production",
+    "title": "Content Production Stack",
+    "category": "workflows",
+    "description": "Manual, reusable prompt sequence.",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/workflows/content-production.md"
+      },
+      {
+        "label": "JSON",
+        "url": "/downloads/workflows/content-production.json"
+      },
+      {
+        "label": "YAML",
+        "url": "/downloads/workflows/content-production.yaml"
+      }
+    ]
+  },
+  {
+    "id": "loan-broker-ai-playbook",
+    "title": "The Loan Broker AI Playbook",
+    "category": "collections",
+    "description": "25 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/loan-broker-ai-playbook"
+      }
+    ]
+  },
+  {
+    "id": "business-funding-ai-prompts",
+    "title": "AI Prompts for Business Funding: 15 Useful Templates",
+    "category": "collections",
+    "description": "15 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/business-funding"
+      }
+    ]
+  },
+  {
+    "id": "agency-starter-kit",
+    "title": "Funding Agency Starter Kit",
+    "category": "collections",
+    "description": "17 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/agency-starter-kit"
+      }
+    ]
+  },
+  {
+    "id": "cold-calling",
+    "title": "Cold Calling Playbook",
+    "category": "collections",
+    "description": "17 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/cold-calling"
+      }
+    ]
+  },
+  {
+    "id": "cold-email",
+    "title": "Cold Email Arsenal",
+    "category": "collections",
+    "description": "5 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/cold-email"
+      }
+    ]
+  },
+  {
+    "id": "linkedin-outreach",
+    "title": "LinkedIn for Loan Brokers",
+    "category": "collections",
+    "description": "6 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/linkedin-outreach"
+      }
+    ]
+  },
+  {
+    "id": "social-media",
+    "title": "Social Media Content Machine",
+    "category": "collections",
+    "description": "21 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/social-media"
+      }
+    ]
+  },
+  {
+    "id": "partner-recruitment",
+    "title": "Referral Partner Recruitment",
+    "category": "collections",
+    "description": "22 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/partner-recruitment"
+      }
+    ]
+  },
+  {
+    "id": "affiliate-growth",
+    "title": "Affiliate Agency Growth",
+    "category": "collections",
+    "description": "6 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/affiliate-growth"
+      }
+    ]
+  },
+  {
+    "id": "client-discovery",
+    "title": "Client Discovery Toolkit",
+    "category": "collections",
+    "description": "17 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/client-discovery"
+      }
+    ]
+  },
+  {
+    "id": "funding-education",
+    "title": "Business Funding Education",
+    "category": "collections",
+    "description": "20 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/funding-education"
+      }
+    ]
+  },
+  {
+    "id": "objection-handling",
+    "title": "Objection Handling Scripts",
+    "category": "collections",
+    "description": "23 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/objection-handling"
+      }
+    ]
+  },
+  {
+    "id": "follow-up-sequences",
+    "title": "Client Follow-Up Sequences",
+    "category": "collections",
+    "description": "14 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/follow-up-sequences"
+      }
+    ]
+  },
+  {
+    "id": "client-retention",
+    "title": "Client Retention & Renewals",
+    "category": "collections",
+    "description": "14 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/client-retention"
+      }
+    ]
+  },
+  {
+    "id": "crm-automation",
+    "title": "CRM Automation Toolkit",
+    "category": "collections",
+    "description": "36 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/crm-automation"
+      }
+    ]
+  },
+  {
+    "id": "agency-sops",
+    "title": "Agency SOP Generator",
+    "category": "collections",
+    "description": "19 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/agency-sops"
+      }
+    ]
+  },
+  {
+    "id": "broker-training",
+    "title": "Broker Recruiting & Training",
+    "category": "collections",
+    "description": "61 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/broker-training"
+      }
+    ]
+  },
+  {
+    "id": "agency-performance",
+    "title": "Agency Performance & KPIs",
+    "category": "collections",
+    "description": "27 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/agency-performance"
+      }
+    ]
+  },
+  {
+    "id": "agency-marketing",
+    "title": "Funding Agency Marketing",
+    "category": "collections",
+    "description": "23 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/agency-marketing"
+      }
+    ]
+  },
+  {
+    "id": "ethical-funding",
+    "title": "Ethical Funding Practices",
+    "category": "collections",
+    "description": "25 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/ethical-funding"
+      }
+    ]
+  },
+  {
+    "id": "solo-broker",
+    "title": "Solo Broker Productivity",
+    "category": "collections",
+    "description": "32 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/solo-broker"
+      }
+    ]
+  },
+  {
+    "id": "agency-scaling",
+    "title": "Scaling Your Funding Agency",
+    "category": "collections",
+    "description": "44 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/agency-scaling"
+      }
+    ]
+  },
+  {
+    "id": "funding-agency-vault",
+    "title": "Funding Agency Vault",
+    "category": "collections",
+    "description": "305 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/funding-agency-vault"
+      }
+    ]
+  },
+  {
+    "id": "agency-launch",
+    "title": "Agency Launch",
+    "category": "collections",
+    "description": "29 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/agency-launch"
+      }
+    ]
+  },
+  {
+    "id": "lead-generation",
+    "title": "Lead Generation",
+    "category": "collections",
+    "description": "51 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/lead-generation"
+      }
+    ]
+  },
+  {
+    "id": "cold-outreach",
+    "title": "Cold Outreach",
+    "category": "collections",
+    "description": "23 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/cold-outreach"
+      }
+    ]
+  },
+  {
+    "id": "underwriting",
+    "title": "Preliminary Deal Analysis",
+    "category": "collections",
+    "description": "20 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/underwriting"
+      }
+    ]
+  },
+  {
+    "id": "referral-partners",
+    "title": "Referral Partners",
+    "category": "collections",
+    "description": "25 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/referral-partners"
+      }
+    ]
+  },
+  {
+    "id": "agency-automation",
+    "title": "Agency Automation",
+    "category": "collections",
+    "description": "46 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/agency-automation"
+      }
+    ]
+  },
+  {
+    "id": "content-marketing",
+    "title": "Content Marketing",
+    "category": "collections",
+    "description": "35 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/content-marketing"
+      }
+    ]
+  },
+  {
+    "id": "business-credit",
+    "title": "Business Credit",
+    "category": "collections",
+    "description": "3 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/business-credit"
+      }
+    ]
+  },
+  {
+    "id": "acquisition-financing",
+    "title": "Acquisition Financing",
+    "category": "collections",
+    "description": "10 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/acquisition-financing"
+      }
+    ]
+  },
+  {
+    "id": "finops",
+    "title": "Financial Operations",
+    "category": "collections",
+    "description": "6 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/finops"
+      }
+    ]
+  },
+  {
+    "id": "compliance",
+    "title": "Responsible Funding Practices",
+    "category": "collections",
+    "description": "25 existing prompts; export from the collection page.",
+    "files": [
+      {
+        "label": "Open and export",
+        "url": "/collections/compliance"
+      }
+    ]
+  },
+  {
+    "id": "full-prompt-registry",
+    "title": "Full Prompt Registry",
+    "category": "prompts",
+    "description": "All existing prompts, variables, originals and source references.",
+    "files": [
+      {
+        "label": "JSON",
+        "url": "/downloads/prompts/registry.json"
+      }
+    ]
+  },
+  {
+    "id": "agency-context",
+    "title": "Agency Context Template",
+    "category": "context-templates",
+    "description": "Agency Context Template",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/context-templates/agency-context.md"
+      }
+    ]
+  },
+  {
+    "id": "funding-readiness-checklist",
+    "title": "Funding Readiness Checklist",
+    "category": "checklists",
+    "description": "Funding Readiness Checklist",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/checklists/funding-readiness-checklist.md"
+      }
+    ]
+  },
+  {
+    "id": "agency-starter-kit",
+    "title": "Agency Starter Kit",
+    "category": "starter-kits",
+    "description": "Agency Starter Kit",
+    "files": [
+      {
+        "label": "Markdown",
+        "url": "/downloads/starter-kits/agency-starter-kit.md"
+      }
+    ]
+  },
+  {
+    "id": "prompt-builder",
+    "title": "Prompt Builder",
+    "category": "standalone",
+    "description": "Portable local HTML utility.",
+    "files": [
+      {
+        "label": "Open HTML",
+        "url": "/standalone/prompt-builder.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/standalone/prompt-builder.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "system-prompt-generator",
+    "title": "System Prompt Generator",
+    "category": "standalone",
+    "description": "Portable local HTML utility.",
+    "files": [
+      {
+        "label": "Open HTML",
+        "url": "/standalone/system-prompt-generator.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/standalone/system-prompt-generator.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "funding-readiness-checklist",
+    "title": "Funding Readiness Checklist",
+    "category": "standalone",
+    "description": "Portable local HTML utility.",
+    "files": [
+      {
+        "label": "Open HTML",
+        "url": "/standalone/funding-readiness-checklist.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/standalone/funding-readiness-checklist.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "agency-context-builder",
+    "title": "Agency Context Builder",
+    "category": "standalone",
+    "description": "Portable local HTML utility.",
+    "files": [
+      {
+        "label": "Open HTML",
+        "url": "/standalone/agency-context-builder.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/standalone/agency-context-builder.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "workflow-planner",
+    "title": "Workflow Planner",
+    "category": "standalone",
+    "description": "Portable local HTML utility.",
+    "files": [
+      {
+        "label": "Open HTML",
+        "url": "/standalone/workflow-planner.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/standalone/workflow-planner.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "prompt-comparison",
+    "title": "Prompt Comparison",
+    "category": "standalone",
+    "description": "Portable local HTML utility.",
+    "files": [
+      {
+        "label": "Open HTML",
+        "url": "/standalone/prompt-comparison.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/standalone/prompt-comparison.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "prompt-reference-card",
+    "title": "Prompt Reference Card",
+    "category": "standalone",
+    "description": "Portable local HTML utility.",
+    "files": [
+      {
+        "label": "Open HTML",
+        "url": "/standalone/prompt-reference-card.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/standalone/prompt-reference-card.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "prompt-of-the-day",
+    "title": "Prompt of the Day",
+    "category": "widgets",
+    "description": "Local widget with embeddable HTML source.",
+    "files": [
+      {
+        "label": "Open widget",
+        "url": "/widgets/prompt-of-the-day.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/widgets/prompt-of-the-day.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "collection-browser",
+    "title": "Collection Browser",
+    "category": "widgets",
+    "description": "Local widget with embeddable HTML source.",
+    "files": [
+      {
+        "label": "Open widget",
+        "url": "/widgets/collection-browser.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/widgets/collection-browser.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "quick-prompt-search",
+    "title": "Quick Prompt Search",
+    "category": "widgets",
+    "description": "Local widget with embeddable HTML source.",
+    "files": [
+      {
+        "label": "Open widget",
+        "url": "/widgets/quick-prompt-search.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/widgets/quick-prompt-search.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "funding-prompt-generator",
+    "title": "Funding Prompt Generator",
+    "category": "widgets",
+    "description": "Local widget with embeddable HTML source.",
+    "files": [
+      {
+        "label": "Open widget",
+        "url": "/widgets/funding-prompt-generator.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/widgets/funding-prompt-generator.html",
+        "download": true
+      }
+    ]
+  },
+  {
+    "id": "prompt-copy-widget",
+    "title": "Prompt Copy Widget",
+    "category": "widgets",
+    "description": "Local widget with embeddable HTML source.",
+    "files": [
+      {
+        "label": "Open widget",
+        "url": "/widgets/prompt-copy-widget.html"
+      },
+      {
+        "label": "Download HTML",
+        "url": "/widgets/prompt-copy-widget.html",
+        "download": true
+      }
+    ]
+  }
+]

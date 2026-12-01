@@ -1,0 +1,25 @@
+id: agency-launch
+name: "Agency Launch Stack"
+source_workflow: agency-launch
+execution: manual
+steps:
+  - order: 1
+    prompt_ref: BV-003
+    title: "Niche Research"
+    human_review: true
+  - order: 2
+    prompt_ref: BV-088
+    title: "Worksheet Prompts — Launch Tool"
+    human_review: true
+  - order: 3
+    prompt_ref: BV-081
+    title: "Elevator Pitch — Intro Pitch"
+    human_review: true
+  - order: 4
+    prompt_ref: BV-035
+    title: "7-Day Action Plan — Onboarding"
+    human_review: true
+  - order: 5
+    prompt_ref: BV-023
+    title: "Habits Tracker — Daily Activity"
+    human_review: true

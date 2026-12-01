@@ -1,0 +1,25 @@
+id: deal-qualification
+name: "Deal Qualification Stack"
+source_workflow: deal-qualification
+execution: manual
+steps:
+  - order: 1
+    prompt_ref: BV-091
+    title: "Pre-Call Framing — Call Prep"
+    human_review: true
+  - order: 2
+    prompt_ref: BV-093
+    title: "Form Fields — Discovery Form"
+    human_review: true
+  - order: 3
+    prompt_ref: BV-133
+    title: "Qualifying Questions — Need Analysis"
+    human_review: true
+  - order: 4
+    prompt_ref: BV-053
+    title: "Checklist — Bank Analysis"
+    human_review: true
+  - order: 5
+    prompt_ref: BV-288
+    title: "Next Steps Script — Post-Qual"
+    human_review: true

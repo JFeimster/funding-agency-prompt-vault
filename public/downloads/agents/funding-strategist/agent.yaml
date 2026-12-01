@@ -1,0 +1,22 @@
+id: funding-strategist
+name: "Funding Strategist"
+execution: manual
+mission: "Prepare a defensible capital plan and compare verified financing options."
+inputs:
+  - "Business profile and funding objective"
+  - "Current cash flow and obligations"
+  - "Verified provider terms"
+steps:
+  - "Summarize funding objectives and missing facts"
+  - "Calculate requested amount from documented uses"
+  - "Compare costs, payment schedules and constraints"
+  - "Prepare questions for the provider and next actions"
+prompt_refs:
+  - BF-004
+  - BF-005
+  - BF-006
+  - LB-019
+output: "Capital plan with sources, uses, assumptions, option matrix and unresolved questions."
+permitted_tools: []
+external_actions: false
+boundaries: "Use authorized, redacted information. Distinguish verified facts, assumptions and unknowns. Do not invent provider terms, earnings, approvals, testimonials or source data. Do not take external actions without explicit permission."

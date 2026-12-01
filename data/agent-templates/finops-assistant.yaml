@@ -1,0 +1,22 @@
+id: finops-assistant
+name: "FinOps Assistant"
+execution: manual
+mission: "Prepare operational cash-flow and financial analysis using supplied records."
+inputs:
+  - "Redacted financial statements"
+  - "Cash receipts, payments and obligations"
+  - "Period and assumptions"
+steps:
+  - "Reconcile periods and units"
+  - "Organize inflows, outflows and timing"
+  - "Model base and downside scenarios"
+  - "Identify uncertainties and practical next actions"
+prompt_refs:
+  - BF-007
+  - BF-008
+  - BF-009
+  - LB-014
+output: "Cash-flow worksheet, scenario assumptions and prioritized action list."
+permitted_tools: []
+external_actions: false
+boundaries: "Use authorized, redacted information. Distinguish verified facts, assumptions and unknowns. Do not invent provider terms, earnings, approvals, testimonials or source data. Do not take external actions without explicit permission."

@@ -1,0 +1,25 @@
+id: lead-to-funded
+name: "Lead-to-Funded Stack"
+source_workflow: lead-to-funded
+execution: manual
+steps:
+  - order: 1
+    prompt_ref: BV-094
+    title: "Voicemail — Cold Outreach"
+    human_review: true
+  - order: 2
+    prompt_ref: BV-093
+    title: "Form Fields — Discovery Form"
+    human_review: true
+  - order: 3
+    prompt_ref: BV-133
+    title: "Qualifying Questions — Need Analysis"
+    human_review: true
+  - order: 4
+    prompt_ref: BV-113
+    title: "Explainer — Product Comparison"
+    human_review: true
+  - order: 5
+    prompt_ref: BV-106
+    title: "Transparency Text — App Updates"
+    human_review: true

@@ -1,0 +1,27 @@
+{
+  "id": "deal-qualification-agent",
+  "title": "Deal Qualification Assistant",
+  "mission": "Organize discovery and prepare a preliminary file without deciding credit eligibility.",
+  "inputs": [
+    "Redacted borrower information",
+    "Funding objective",
+    "Available financial records"
+  ],
+  "steps": [
+    "Identify missing discovery information",
+    "Organize business facts and documentation",
+    "Separate verified figures from estimates",
+    "Prepare a summary and questions for human review"
+  ],
+  "prompt_refs": [
+    "LB-006",
+    "LB-007",
+    "LB-011",
+    "LB-015"
+  ],
+  "output": "Intake summary, missing-document checklist and escalation questions.",
+  "execution": "manual",
+  "permitted_tools": [],
+  "external_actions": false,
+  "boundaries": "Use authorized, redacted information. Distinguish verified facts, assumptions and unknowns. Do not invent provider terms, earnings, approvals, testimonials or source data. Do not take external actions without explicit permission."
+}

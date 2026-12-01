@@ -1,0 +1,28 @@
+{
+  "id": "lead-to-funded",
+  "title": "Lead-to-Funded Stack",
+  "source_workflow": "lead-to-funded",
+  "execution": "manual",
+  "steps": [
+    {
+      "order": 1,
+      "prompt_id": "BV-094"
+    },
+    {
+      "order": 2,
+      "prompt_id": "BV-093"
+    },
+    {
+      "order": 3,
+      "prompt_id": "BV-133"
+    },
+    {
+      "order": 4,
+      "prompt_id": "BV-113"
+    },
+    {
+      "order": 5,
+      "prompt_id": "BV-106"
+    }
+  ]
+}

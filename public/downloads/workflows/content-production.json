@@ -1,0 +1,28 @@
+{
+  "id": "content-production",
+  "title": "Content Production Stack",
+  "source_workflow": "content-production",
+  "execution": "manual",
+  "steps": [
+    {
+      "order": 1,
+      "prompt_id": "BV-204"
+    },
+    {
+      "order": 2,
+      "prompt_id": "BV-101"
+    },
+    {
+      "order": 3,
+      "prompt_id": "BV-127"
+    },
+    {
+      "order": 4,
+      "prompt_id": "BV-129"
+    },
+    {
+      "order": 5,
+      "prompt_id": "BV-125"
+    }
+  ]
+}

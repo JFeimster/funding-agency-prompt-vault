@@ -1,0 +1,28 @@
+{
+  "id": "agency-launch",
+  "title": "Agency Launch Stack",
+  "source_workflow": "agency-launch",
+  "execution": "manual",
+  "steps": [
+    {
+      "order": 1,
+      "prompt_id": "BV-003"
+    },
+    {
+      "order": 2,
+      "prompt_id": "BV-088"
+    },
+    {
+      "order": 3,
+      "prompt_id": "BV-081"
+    },
+    {
+      "order": 4,
+      "prompt_id": "BV-035"
+    },
+    {
+      "order": 5,
+      "prompt_id": "BV-023"
+    }
+  ]
+}

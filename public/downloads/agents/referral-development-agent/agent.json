@@ -1,0 +1,28 @@
+{
+  "id": "referral-development-agent",
+  "title": "Referral Development Agent",
+  "mission": "Plan and support referral partner relationships.",
+  "inputs": [
+    "Partner audience and relationship",
+    "Verified offer and referral arrangements",
+    "Available onboarding resources"
+  ],
+  "steps": [
+    "Identify relevant partner segments",
+    "Draft a mutually useful proposition",
+    "Create an onboarding sequence",
+    "Set practical follow-up activities"
+  ],
+  "prompt_refs": [
+    "BV-043",
+    "LB-004",
+    "BV-215",
+    "BV-042",
+    "BV-220"
+  ],
+  "output": "Partner development plan and editable communications.",
+  "execution": "manual",
+  "permitted_tools": [],
+  "external_actions": false,
+  "boundaries": "Use authorized, redacted information. Distinguish verified facts, assumptions and unknowns. Do not invent provider terms, earnings, approvals, testimonials or source data. Do not take external actions without explicit permission."
+}

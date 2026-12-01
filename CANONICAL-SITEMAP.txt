@@ -499,3 +499,17 @@
 /workspace/import
 /workspace/export
 /workspace/settings
+/downloads
+/downloads/agents
+/downloads/skills
+/downloads/master-prompts
+/downloads/system-instructions
+/downloads/knowledge-packs
+/downloads/workflows
+/downloads/collections
+/downloads/prompts
+/downloads/context-templates
+/downloads/checklists
+/downloads/starter-kits
+/downloads/standalone
+/downloads/widgets

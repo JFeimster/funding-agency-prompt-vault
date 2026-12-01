@@ -1,0 +1,155 @@
+[
+  {
+    "id": "prompt-generator",
+    "title": "Prompt Generator",
+    "description": "Compose a structured prompt from a goal, role and deliverable.",
+    "fields": [
+      "Task",
+      "Role",
+      "Audience",
+      "Context",
+      "Output format",
+      "Constraints"
+    ]
+  },
+  {
+    "id": "prompt-optimizer",
+    "title": "Prompt Optimizer",
+    "description": "Turn a rough instruction into a reusable structured template.",
+    "fields": [
+      "Original prompt",
+      "Desired outcome",
+      "Required inputs",
+      "Output format",
+      "Constraints"
+    ]
+  },
+  {
+    "id": "prompt-analyzer",
+    "title": "Prompt Analyzer",
+    "description": "Inspect prompt structure, placeholders and potential gaps.",
+    "fields": [
+      "Prompt"
+    ]
+  },
+  {
+    "id": "prompt-variables",
+    "title": "Prompt Variables",
+    "description": "Extract bracketed placeholders and fill them without changing your source.",
+    "fields": [
+      "Template"
+    ]
+  },
+  {
+    "id": "context-builder",
+    "title": "Context Builder",
+    "description": "Compose a reusable business context profile.",
+    "fields": [
+      "Business",
+      "Audience",
+      "Offer",
+      "Brand voice",
+      "Known facts",
+      "Boundaries"
+    ]
+  },
+  {
+    "id": "system-prompt-builder",
+    "title": "System Prompt Builder",
+    "description": "Define role, behavior, operating boundaries and response format.",
+    "fields": [
+      "Role",
+      "Mission",
+      "Responsibilities",
+      "Restrictions",
+      "Response format"
+    ]
+  },
+  {
+    "id": "workflow-builder",
+    "title": "Workflow Builder",
+    "description": "Select and order existing prompts into a manual workflow.",
+    "fields": [
+      "Workflow title"
+    ]
+  },
+  {
+    "id": "agent-builder",
+    "title": "Agent Builder",
+    "description": "Draft a portable agent instruction specification.",
+    "fields": [
+      "Agent name",
+      "Mission",
+      "Inputs",
+      "Permitted tools",
+      "Workflow",
+      "Escalation conditions"
+    ]
+  },
+  {
+    "id": "skill-builder",
+    "title": "Skill Builder",
+    "description": "Generate a SKILL.md draft from a defined repeatable task.",
+    "fields": [
+      "Skill name",
+      "Description",
+      "Inputs",
+      "Procedure",
+      "Output",
+      "Limitations"
+    ]
+  },
+  {
+    "id": "mcp-config-builder",
+    "title": "MCP Configuration Builder",
+    "description": "Draft MCP server configuration for a known transport and endpoint.",
+    "fields": [
+      "Server name",
+      "Transport (stdio or http)",
+      "Command or URL",
+      "Arguments (one per line)"
+    ]
+  },
+  {
+    "id": "instruction-builder",
+    "title": "Instruction Builder",
+    "description": "Produce reusable project and assistant instructions.",
+    "fields": [
+      "Mission",
+      "Scope",
+      "Priorities",
+      "Process",
+      "Restrictions"
+    ]
+  },
+  {
+    "id": "knowledge-builder",
+    "title": "Knowledge Builder",
+    "description": "Organize provided facts into a portable knowledge reference.",
+    "fields": [
+      "Title",
+      "Facts",
+      "Sources",
+      "Unknowns",
+      "Update cadence"
+    ]
+  },
+  {
+    "id": "prompt-converter",
+    "title": "Prompt Converter",
+    "description": "Convert text to Markdown, JSON or plain text without changing its meaning.",
+    "fields": [
+      "Prompt",
+      "Format (json, markdown or text)"
+    ]
+  },
+  {
+    "id": "prompt-testing",
+    "title": "Prompt Testing",
+    "description": "Check structure and substitution using supplied example inputs.",
+    "fields": [
+      "Prompt",
+      "Test values (key=value, one per line)"
+    ]
+  }
+]

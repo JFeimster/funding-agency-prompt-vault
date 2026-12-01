@@ -1,0 +1,58 @@
+[
+  {
+    "id": "quick-prompts-vs-operator-templates",
+    "title": "Quick Prompts vs Operator Templates",
+    "summary": "Use the concise original for immediate brainstorming. Use the Operator Template when you need consistent, repeatable results.",
+    "steps": "Open a dossier; compare the original and structured text; select the appropriate version; check facts before using output.",
+    "link": "/prompts"
+  },
+  {
+    "id": "building-your-first-workflow",
+    "title": "Build Your First Workflow",
+    "summary": "A workflow connects prompt outputs to subsequent inputs; it is a manual sequence, not an autonomous agent.",
+    "steps": "Select an existing stack; configure the first prompt; review its output; carry relevant facts into the next step; export your sequence.",
+    "link": "/workflows"
+  },
+  {
+    "id": "prompt-engineering-for-brokers",
+    "title": "Prompt Engineering for Funding Brokers",
+    "summary": "Specify the task, business context, relevant source facts, output format and constraints.",
+    "steps": "Start with a concrete outcome. Provide only relevant redacted data. Ask for a usable deliverable. Review unsupported claims and missing information.",
+    "link": "/tools/prompt-generator"
+  },
+  {
+    "id": "using-prompt-forge",
+    "title": "Using Prompt Forge",
+    "summary": "Forge substitutes variables and optionally attaches reusable master context.",
+    "steps": "Choose a template; fill its required fields; inspect the live preview; copy or export; save the prompt to My Stack.",
+    "link": "/builder"
+  },
+  {
+    "id": "building-an-ai-funding-agency",
+    "title": "Building an AI-Powered Funding Agency",
+    "summary": "Start with repeatable manual processes before connecting automation.",
+    "steps": "Map prospecting, discovery, education, follow-up and operations; document each process; introduce a prompt stack; identify measurable bottlenecks.",
+    "link": "/categories/agency-operations"
+  },
+  {
+    "id": "responsible-ai-for-funding",
+    "title": "Responsible AI for Funding",
+    "summary": "Treat outputs as drafts. AI does not establish actual eligibility, product terms or compliance.",
+    "steps": "Redact personal information; use verified provider facts; avoid promises; obtain required permissions; review the final communication.",
+    "link": "/categories/compliance-ethics"
+  },
+  {
+    "id": "creating-reusable-context",
+    "title": "Creating Reusable Context",
+    "summary": "Reusable context reduces repeated typing and improves consistency.",
+    "steps": "Define your business, audience, offers, voice and limitations. Save only non-sensitive facts. Update stale details before use.",
+    "link": "/tools/context-builder"
+  },
+  {
+    "id": "exporting-prompts-and-skills",
+    "title": "Exporting Prompts and Skills",
+    "summary": "Portable files let you reuse work across tools without requiring a connected AI provider.",
+    "steps": "Export Markdown for instructions, JSON for structured records, and TXT for simple copy. Review any generated skill or agent specification before installing.",
+    "link": "/tools/skill-builder"
+  }
+]

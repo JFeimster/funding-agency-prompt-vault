@@ -1,0 +1,7 @@
+{
+  "generated": 132,
+  "registry": "src/data/asset-registry.json",
+  "generator": "scripts/generate-artwork.mjs",
+  "existingAssetsPreserved": true,
+  "source": "Original deterministic SVG artwork generated from site catalog records"
+}

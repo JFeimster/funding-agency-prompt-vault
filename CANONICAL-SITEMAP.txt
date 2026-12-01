@@ -513,3 +513,9 @@
 /downloads/starter-kits
 /downloads/standalone
 /downloads/widgets
+/prompts/by-role/affiliate
+/prompts/by-role/marketer
+/prompts/by-role/team-leader
+/prompts/by-platform/chatgpt
+/prompts/by-platform/claude
+/prompts/by-platform/gemini

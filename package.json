@@ -11,7 +11,12 @@
     "test": "vitest run",
     "validate:source": "node scripts/validate-source.mjs",
     "import:package": "node scripts/import-prompt-package.mjs",
-    "validate:routes": "node scripts/validate-routes.mjs"
+    "validate:routes": "node scripts/validate-routes.mjs",
+    "generate:artwork": "node scripts/generate-artwork.mjs",
+    "generate:downloads": "node scripts/generate-downloads.mjs",
+    "generate:resources": "node scripts/generate-resource-index.mjs",
+    "generate:asset-manifest": "node scripts/generate-asset-manifest.mjs",
+    "inspect:content": "node scripts/inspect-content.mjs"
   },
   "dependencies": {
     "react": "^19.2.0",

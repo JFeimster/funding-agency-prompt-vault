@@ -1,0 +1,29 @@
+{
+  "theme": "CAPITAL AMMO",
+  "surfaces": [
+    {
+      "surface": "collection",
+      "component": "CollectionCard",
+      "art": "collections",
+      "interaction": "Open collection; export existing registry membership"
+    },
+    {
+      "surface": "workflow",
+      "component": "WorkflowCard",
+      "art": "workflows",
+      "interaction": "Open manual stack"
+    },
+    {
+      "surface": "tool",
+      "component": "ToolFactory",
+      "art": "icons",
+      "interaction": "Local input and preview"
+    },
+    {
+      "surface": "navigation",
+      "component": "MegaMenu",
+      "source": "navigation.json",
+      "interaction": "Grouped direct links and expandable menus"
+    }
+  ]
+}

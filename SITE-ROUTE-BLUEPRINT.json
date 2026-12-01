@@ -1,6 +1,6 @@
 {
   "app": "The Funding Agency Prompt Vault",
-  "route_count": 515,
+  "route_count": 521,
   "routes": [
     "/",
     "/prompts",
@@ -516,7 +516,13 @@
     "/downloads/checklists",
     "/downloads/starter-kits",
     "/downloads/standalone",
-    "/downloads/widgets"
+    "/downloads/widgets",
+    "/prompts/by-role/affiliate",
+    "/prompts/by-role/marketer",
+    "/prompts/by-role/team-leader",
+    "/prompts/by-platform/chatgpt",
+    "/prompts/by-platform/claude",
+    "/prompts/by-platform/gemini"
   ],
   "dynamic_sources": [
     "src/data/registry.json",

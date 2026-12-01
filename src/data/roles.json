@@ -1,0 +1,34 @@
+[
+  {
+    "id": "broker",
+    "title": "Broker"
+  },
+  {
+    "id": "agency-owner",
+    "title": "Agency owner"
+  },
+  {
+    "id": "referral-partner",
+    "title": "Referral partner"
+  },
+  {
+    "id": "business-owner",
+    "title": "Business owner"
+  },
+  {
+    "id": "agent",
+    "title": "Agent"
+  },
+  {
+    "id": "leader",
+    "title": "Team leader"
+  },
+  {
+    "id": "affiliate",
+    "title": "Affiliate"
+  },
+  {
+    "id": "marketer",
+    "title": "Marketer"
+  }
+]

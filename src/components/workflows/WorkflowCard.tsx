@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom';import {CatalogArt} from '../editorial/CatalogArt';import {collectionTitle,type Workflow} from '../../lib/registry';
+export function WorkflowCard({workflow:w}:{workflow:Workflow}){return <Link className="workflow-card visual-card" to={'/workflows/'+w.slug}><CatalogArt kind="workflows" id={w.id}/><div className="visual-card-body"><small>{collectionTitle(w.collection).toUpperCase()} / {w.steps.length} STEPS</small><h2>{w.title}</h2><p>{w.description||'A manual sequence of reusable prompts.'}</p><span>OPEN WORKFLOW →</span></div></Link>}

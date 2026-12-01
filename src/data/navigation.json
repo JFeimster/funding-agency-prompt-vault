@@ -1,0 +1,214 @@
+[
+  {
+    "title": "Discover",
+    "path": "/",
+    "links": [
+      [
+        "Mission control",
+        "/"
+      ],
+      [
+        "All categories",
+        "/categories"
+      ],
+      [
+        "Recent additions",
+        "/prompts/new"
+      ],
+      [
+        "Featured picks",
+        "/prompts/popular"
+      ]
+    ]
+  },
+  {
+    "title": "Vault",
+    "path": "/prompts",
+    "links": [
+      [
+        "All prompts",
+        "/prompts"
+      ],
+      [
+        "Advanced prompts",
+        "/prompts/advanced"
+      ],
+      [
+        "Browse by role",
+        "/prompts/by-role"
+      ],
+      [
+        "Browse by platform",
+        "/prompts/by-platform"
+      ],
+      [
+        "Compare prompts",
+        "/prompts/compare"
+      ],
+      [
+        "Create a prompt",
+        "/prompts/submit"
+      ]
+    ]
+  },
+  {
+    "title": "Forge",
+    "path": "/builder",
+    "links": [
+      [
+        "Prompt Forge",
+        "/builder"
+      ],
+      [
+        "Master context",
+        "/master-prompt"
+      ],
+      [
+        "Prompt Generator",
+        "/tools/prompt-generator"
+      ],
+      [
+        "Prompt Optimizer",
+        "/tools/prompt-optimizer"
+      ]
+    ]
+  },
+  {
+    "title": "Stacks",
+    "path": "/workflows",
+    "links": [
+      [
+        "Workflow library",
+        "/workflows"
+      ],
+      [
+        "Build a workflow",
+        "/tools/workflow-builder"
+      ],
+      [
+        "My Stack",
+        "/my-stack"
+      ]
+    ]
+  },
+  {
+    "title": "Collections",
+    "path": "/collections",
+    "links": [
+      [
+        "All collections",
+        "/collections"
+      ],
+      [
+        "Funding Agency Vault",
+        "/collections/funding-agency-vault"
+      ],
+      [
+        "Agency launch",
+        "/collections/agency-launch"
+      ],
+      [
+        "Agency automation",
+        "/collections/agency-automation"
+      ]
+    ]
+  },
+  {
+    "title": "Tools",
+    "path": "/tools",
+    "links": [
+      [
+        "All workstations",
+        "/tools"
+      ],
+      [
+        "Agent Builder",
+        "/tools/agent-builder"
+      ],
+      [
+        "Skill Builder",
+        "/tools/skill-builder"
+      ],
+      [
+        "MCP configuration",
+        "/tools/mcp-config-builder"
+      ],
+      [
+        "Prompt testing",
+        "/tools/prompt-testing"
+      ]
+    ]
+  },
+  {
+    "title": "Workspace",
+    "path": "/workspace",
+    "links": [
+      [
+        "Overview",
+        "/workspace"
+      ],
+      [
+        "Projects",
+        "/workspace/projects"
+      ],
+      [
+        "Profiles",
+        "/workspace/profiles"
+      ],
+      [
+        "Templates",
+        "/workspace/templates"
+      ],
+      [
+        "Agents",
+        "/workspace/agents"
+      ],
+      [
+        "Skills",
+        "/workspace/skills"
+      ],
+      [
+        "Import / export",
+        "/workspace/export"
+      ]
+    ]
+  },
+  {
+    "title": "Resources",
+    "path": "/downloads",
+    "links": [
+      [
+        "Asset factory",
+        "/downloads"
+      ],
+      [
+        "Field guides",
+        "/guides"
+      ],
+      [
+        "Agent library",
+        "/downloads/agents"
+      ],
+      [
+        "Skill library",
+        "/downloads/skills"
+      ],
+      [
+        "Standalone tools",
+        "/downloads/standalone"
+      ],
+      [
+        "Widgets",
+        "/downloads/widgets"
+      ],
+      [
+        "Glossary",
+        "/glossary"
+      ],
+      [
+        "FAQ",
+        "/faq"
+      ]
+    ]
+  }
+]

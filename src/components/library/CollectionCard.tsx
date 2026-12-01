@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom';import {CatalogArt} from '../editorial/CatalogArt';
+export function CollectionCard({collection:c}:{collection:{id:string;slug:string;title:string;prompt_count:number}}){return <Link className="collection-card visual-card" to={'/collections/'+c.slug}><CatalogArt kind="collections" id={c.slug}/><div className="visual-card-body"><small>{c.prompt_count} PROMPTS</small><h3>{c.title}</h3><span>EXPLORE PACK →</span></div></Link>}

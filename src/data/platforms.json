@@ -1,0 +1,68 @@
+[
+  {
+    "id": "chatgpt",
+    "title": "ChatGPT",
+    "mode": "manual-copy",
+    "connection": "not-connected"
+  },
+  {
+    "id": "claude",
+    "title": "Claude",
+    "mode": "manual-copy",
+    "connection": "not-connected"
+  },
+  {
+    "id": "gemini",
+    "title": "Gemini",
+    "mode": "manual-copy",
+    "connection": "not-connected"
+  },
+  {
+    "id": "email",
+    "title": "Email",
+    "mode": "prompt-context",
+    "connection": "not-connected"
+  },
+  {
+    "id": "linkedin",
+    "title": "LinkedIn",
+    "mode": "prompt-context",
+    "connection": "not-connected"
+  },
+  {
+    "id": "phone",
+    "title": "Phone",
+    "mode": "prompt-context",
+    "connection": "not-connected"
+  },
+  {
+    "id": "sms",
+    "title": "SMS",
+    "mode": "prompt-context",
+    "connection": "not-connected"
+  },
+  {
+    "id": "social",
+    "title": "Social",
+    "mode": "prompt-context",
+    "connection": "not-connected"
+  },
+  {
+    "id": "notion",
+    "title": "Notion",
+    "mode": "prompt-context",
+    "connection": "not-connected"
+  },
+  {
+    "id": "crm",
+    "title": "CRM",
+    "mode": "prompt-context",
+    "connection": "not-connected"
+  },
+  {
+    "id": "internal",
+    "title": "Internal",
+    "mode": "prompt-context",
+    "connection": "not-connected"
+  }
+]

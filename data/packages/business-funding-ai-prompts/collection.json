@@ -1,0 +1,69 @@
+{
+  "id": "business-funding-ai-prompts",
+  "title": "AI Prompts for Business Funding: 15 Useful Templates",
+  "version": "1.0.0",
+  "language": "en-US",
+  "publisher": "Moonshine Capital / Distilled Funding",
+  "source": {
+    "title": "AI Prompts for Business Funding: 15 Useful Templates",
+    "url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding",
+    "sha256": "5dcc21351c9dd02d0accd15d8ae5ac1242b3cb7edf07010f8b6a3a5fbcdbcd29",
+    "artifact": "approved-article.md"
+  },
+  "prompt_count": 15,
+  "master_paragraph_count": 5,
+  "categories": [
+    {
+      "id": "funding-readiness",
+      "title": "Assess Your Business Funding Readiness",
+      "tagline": "Know where you stand.",
+      "prompt_ids": [
+        "BF-001",
+        "BF-002",
+        "BF-003"
+      ]
+    },
+    {
+      "id": "capital-requirements",
+      "title": "Determine How Much Funding Your Business Needs",
+      "tagline": "Size the capital request.",
+      "prompt_ids": [
+        "BF-004",
+        "BF-005",
+        "BF-006"
+      ]
+    },
+    {
+      "id": "business-financials",
+      "title": "Analyze Your Business Financials With AI",
+      "tagline": "Understand the numbers.",
+      "prompt_ids": [
+        "BF-007",
+        "BF-008",
+        "BF-009"
+      ]
+    },
+    {
+      "id": "application-preparation",
+      "title": "Prepare Your Business Loan Application",
+      "tagline": "Prepare the file.",
+      "prompt_ids": [
+        "BF-010",
+        "BF-011",
+        "BF-012"
+      ]
+    },
+    {
+      "id": "financing-evaluation",
+      "title": "Research Lenders and Evaluate Financing Offers",
+      "tagline": "Compare and prepare.",
+      "prompt_ids": [
+        "BF-013",
+        "BF-014",
+        "BF-015"
+      ]
+    }
+  ],
+  "disclaimer": "Educational funding preparation only; verify data, calculations, provider requirements and financing terms with qualified reviewers. No approval predictions, credit decisions, submissions, or external actions. Use anonymized inputs.",
+  "license_status": "Publisher-controlled; owner approved publication of these 15 reviewed templates on the existing consumer sites."
+}

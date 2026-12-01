@@ -1,0 +1,3 @@
+# Architecture
+
+Vite serves a React Router SPA. `src/App.tsx` owns navigation and application surfaces. `src/lib/registry.ts` merges two immutable generated package projections. `src/lib/assemble.ts` performs one-pass literal variable substitution. `src/lib/search.ts` filters approved metadata and derived channel/audience/output facets. `src/lib/storage.ts` uses a single versioned localStorage key. `src/lib/export.ts` creates browser downloads. CSS tokens and reference-driven layout live in `src/styles/capital-ammo.css`. Vercel rewrites deep links to index.html and adds X-Robots-Tag. No server, authentication, AI provider or database is present.

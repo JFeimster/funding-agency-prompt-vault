@@ -1,0 +1,3 @@
+# Content model
+
+Two canonical packages are imported with `scripts/import-prompt-package.mjs`: `loan-broker-ai-playbook` at commit `a66cc61151134e96e4390de32ccb8229dbe4d651` (25 LB IDs) and `business-funding-ai-prompts` at commit `39a3f837924554b3fa46b945d5a03ff7acee3e3c` (15 BF IDs). Each has its own package snapshot, provenance, source lock, prompt registry, and workflow projection. No template text is hand edited. App metadata groups source categories into public mission categories. Channel and output facets are derived from titles/use cases for discovery only; they are not canonical source claims. Workflows remain manual reviewed sequences.

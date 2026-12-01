@@ -1,0 +1,80 @@
+{
+  "id": "loan-broker-ai-playbook",
+  "title": "The Loan Broker AI Playbook",
+  "version": "1.0.0",
+  "language": "en-US",
+  "publisher": "Moonshine Capital / Distilled Funding",
+  "source": {
+    "title": "ChatGPT Prompts for Loan Brokers: 25 Ready-to-Use Ideas",
+    "url": "https://www.distilledfunding.com/post/chatgpt-prompts-for-loan-brokers",
+    "sha256": "7e9313627db6585eb4da9e6989494f2553e50422de813510c1f525799e4a0f69",
+    "artifact": "approved-article.md"
+  },
+  "prompt_count": 25,
+  "master_paragraph_count": 10,
+  "categories": [
+    {
+      "id": "prospecting",
+      "title": "Prospecting",
+      "tagline": "Find the deal.",
+      "prompt_ids": [
+        "LB-001",
+        "LB-002",
+        "LB-003",
+        "LB-004",
+        "LB-005"
+      ]
+    },
+    {
+      "id": "borrower-intake",
+      "title": "Borrower Intake and Preliminary Review",
+      "tagline": "Know your borrower.",
+      "prompt_ids": [
+        "LB-006",
+        "LB-007",
+        "LB-008",
+        "LB-009",
+        "LB-010"
+      ]
+    },
+    {
+      "id": "financial-analysis",
+      "title": "Financial Analysis and Document Preparation",
+      "tagline": "Check the numbers.",
+      "prompt_ids": [
+        "LB-011",
+        "LB-012",
+        "LB-013",
+        "LB-014",
+        "LB-015"
+      ]
+    },
+    {
+      "id": "lender-submissions",
+      "title": "Lender Research and Deal Submissions",
+      "tagline": "Package the deal.",
+      "prompt_ids": [
+        "LB-016",
+        "LB-017",
+        "LB-018",
+        "LB-019",
+        "LB-020"
+      ]
+    },
+    {
+      "id": "pipeline",
+      "title": "Follow-Ups, CRM, and Pipeline Management",
+      "tagline": "Run your pipeline.",
+      "prompt_ids": [
+        "LB-021",
+        "LB-022",
+        "LB-023",
+        "LB-024",
+        "LB-025"
+      ]
+    }
+  ],
+  "disclaimer": "This article is provided for educational and informational purposes. It does not constitute legal, financial, underwriting, or regulatory compliance advice. AI-generated outputs may contain errors. Always verify financial information, lender requirements, applicable laws, and data-handling policies before using AI in financing-related activities. Financing decisions remain subject to the relevant provider's authorized review process.",
+  "training_url": "https://www.distilledfunding.com/challenge-page/loan-broker-prompt-vault",
+  "license_status": "Publisher-controlled; distribution terms subject to owner approval."
+}

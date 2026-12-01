@@ -1,0 +1,26 @@
+{
+  "format_version": 1,
+  "collection": {
+    "id": "loan-broker-ai-playbook",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "JFeimster/ai-agent-arsenal",
+    "path": "ai-tools/prompts/loan-broker-ai-playbook",
+    "commit": "a66cc61151134e96e4390de32ccb8229dbe4d651",
+    "commit_url": "https://github.com/JFeimster/ai-agent-arsenal/tree/a66cc61151134e96e4390de32ccb8229dbe4d651/ai-tools/prompts/loan-broker-ai-playbook"
+  },
+  "source_files_sha256": {
+    "collection.json": "0b607b67eedb4c407f9012b18a6c8d729eb59a660f56979adf438cf2e826c133",
+    "prompts.json": "382383896255e0adec483a044345e73f10806f7a5d9d340d90d5a8327e67d953",
+    "prompts.schema.json": "4c3b76df1798d2b69791f3e12bd76a3528b74b487d3e346b3e382b678485a8e9",
+    "master-prompt.md": "06e4c2036441a5f942e0245cf51d0a0df2b1b4abf5f5d8896fa1a040dc3cff4e",
+    "workflows.json": "371a5af243c25a4f034d7d6a9709f0e6a0d0e0df0393d426df8139b6f93906e8",
+    "approved-article.md": "7e9313627db6585eb4da9e6989494f2553e50422de813510c1f525799e4a0f69"
+  },
+  "consumer_artifacts_sha256": {
+    "src/data/registry.json": "382383896255e0adec483a044345e73f10806f7a5d9d340d90d5a8327e67d953",
+    "src/data/workflows.json": "371a5af243c25a4f034d7d6a9709f0e6a0d0e0df0393d426df8139b6f93906e8"
+  },
+  "source_artifact_note": "The declared source artifact is hash-verified during import and is not vendored as a separate consumer copy."
+}

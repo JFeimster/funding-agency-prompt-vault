@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Business Funding AI Prompts registry",
+  "type": "object",
+  "required": [
+    "collection",
+    "prompts"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "variable": {
+      "type": "object",
+      "required": [
+        "key",
+        "placeholder",
+        "label",
+        "type",
+        "required"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "placeholder": {
+          "type": "string",
+          "pattern": "^\\[.+\\]$"
+        },
+        "label": {
+          "type": "string"
+        },
+        "type": {
+          "const": "textarea"
+        },
+        "required": {
+          "const": true
+        }
+      }
+    }
+  },
+  "properties": {
+    "collection": {
+      "type": "object",
+      "required": [
+        "id",
+        "version",
+        "source",
+        "prompt_count",
+        "categories",
+        "master_prompt",
+        "disclaimer"
+      ],
+      "properties": {
+        "id": {
+          "const": "business-funding-ai-prompts"
+        },
+        "version": {
+          "type": "string"
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "url",
+            "sha256"
+          ]
+        },
+        "prompt_count": {
+          "const": 15
+        },
+        "master_paragraph_count": {
+          "const": 5
+        },
+        "categories": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "master_prompt": {
+          "type": "object",
+          "required": [
+            "paragraphs",
+            "variables"
+          ],
+          "properties": {
+            "paragraphs": {
+              "type": "array",
+              "minItems": 5,
+              "maxItems": 5,
+              "items": {
+                "type": "string"
+              }
+            },
+            "variables": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variable"
+              }
+            }
+          }
+        },
+        "disclaimer": {
+          "type": "string"
+        }
+      }
+    },
+    "prompts": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {
+        "type": "object",
+        "required": [
+          "slug",
+          "title",
+          "use_case",
+          "template",
+          "expected_output",
+          "version",
+          "source_url",
+          "id",
+          "number",
+          "category",
+          "variables",
+          "human_review_required"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "slug": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "use_case": {
+            "type": "string",
+            "minLength": 1
+          },
+          "template": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected_output": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^BF-[0-9]{3}$"
+          },
+          "number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 15
+          },
+          "category": {
+            "enum": [
+              "funding-readiness",
+              "capital-requirements",
+              "business-financials",
+              "application-preparation",
+              "financing-evaluation"
+            ]
+          },
+          "variables": {
+            "type": "array",
+            "minItems": 0,
+            "items": {
+              "$ref": "#/$defs/variable"
+            }
+          },
+          "human_review_required": {
+            "const": true
+          }
+        }
+      }
+    }
+  }
+}

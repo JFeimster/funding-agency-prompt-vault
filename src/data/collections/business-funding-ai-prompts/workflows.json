@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0",
+  "workflows": [
+    {
+      "id": "business-funding-preparation",
+      "title": "Business funding preparation workflow",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding",
+      "scenario": "Article-derived manual sequence for an entrepreneur preparing to evaluate financing; use anonymized facts and verify each output.",
+      "execution_mode": "manual-reviewed",
+      "steps": [
+        {
+          "order": 1,
+          "prompt_id": "BF-001",
+          "stage": "Business Funding Readiness",
+          "deliverable": "A funding readiness report identifying strengths, weaknesses, missing information, and recommended next steps.",
+          "human_review_required": true
+        },
+        {
+          "order": 2,
+          "prompt_id": "BF-002",
+          "stage": "Identifying Funding Eligibility Gaps",
+          "deliverable": "A gap analysis showing what appears to be in place and what needs attention before applying.",
+          "human_review_required": true
+        },
+        {
+          "order": 3,
+          "prompt_id": "BF-004",
+          "stage": "Calculating Business Funding Needs",
+          "deliverable": "An itemized funding requirements analysis with a defensible capital request.",
+          "human_review_required": true
+        },
+        {
+          "order": 4,
+          "prompt_id": "BF-006",
+          "stage": "Debt Affordability and Repayment Analysis",
+          "deliverable": "A repayment affordability analysis with downside scenarios.",
+          "human_review_required": true
+        },
+        {
+          "order": 5,
+          "prompt_id": "BF-007",
+          "stage": "Business Cash Flow Analysis",
+          "deliverable": "A cash flow trend analysis and prioritized improvement plan.",
+          "human_review_required": true
+        },
+        {
+          "order": 6,
+          "prompt_id": "BF-008",
+          "stage": "Reviewing Business Financial Statements",
+          "deliverable": "A preliminary financial health report and a list of questions for your accountant.",
+          "human_review_required": true
+        },
+        {
+          "order": 7,
+          "prompt_id": "BF-009",
+          "stage": "Financial Projections and Scenario Planning",
+          "deliverable": "A three-scenario financial forecast that can be reviewed with an accountant, financing professional, or business adviser.",
+          "human_review_required": true
+        },
+        {
+          "order": 8,
+          "prompt_id": "BF-010",
+          "stage": "a Business Funding Application Checklist",
+          "deliverable": "A customized funding application checklist and document tracker.",
+          "human_review_required": true
+        },
+        {
+          "order": 9,
+          "prompt_id": "BF-011",
+          "stage": "Writing a Business Plan for Funding",
+          "deliverable": "A structured business plan draft ready for review and refinement.",
+          "human_review_required": true
+        },
+        {
+          "order": 10,
+          "prompt_id": "BF-012",
+          "stage": "a Loan Purpose and Use-of-Funds Statement",
+          "deliverable": "A concise funding request that communicates how the capital will be deployed.",
+          "human_review_required": true
+        },
+        {
+          "order": 11,
+          "prompt_id": "BF-013",
+          "stage": "Finding Business Funding Providers",
+          "deliverable": "A research-backed financing provider shortlist.",
+          "human_review_required": true
+        },
+        {
+          "order": 12,
+          "prompt_id": "BF-014",
+          "stage": "Comparing Business Loan Offers",
+          "deliverable": "A financing offer comparison and risk review.",
+          "human_review_required": true
+        },
+        {
+          "order": 13,
+          "prompt_id": "BF-015",
+          "stage": "Preparing for a Lender Interview",
+          "deliverable": "A mock underwriting interview and preparation report.",
+          "human_review_required": true
+        }
+      ]
+    }
+  ]
+}

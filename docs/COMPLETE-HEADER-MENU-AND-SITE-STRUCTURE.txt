@@ -1,0 +1,17 @@
+HEADER
+Discover /
+Vault /prompts
+Forge /builder
+Stacks /workflows
+My Stack /my-stack
+Global search Ctrl/Cmd+K
+Mobile menu toggle
+
+MISSION RAIL
+All prompts, five populated mission categories, two source collections, Favorites, Recently used, Getting started
+
+FOOTER
+About, Privacy, Terms, Resources
+
+FULL ROUTE INVENTORY
+See CANONICAL-SITEMAP.txt (67 concrete routes).

@@ -1,0 +1,12 @@
+{
+  "name": "The Funding Agency Prompt Vault",
+  "slug": "funding-agency-prompt-vault",
+  "description": "CAPITAL AMMO design variation of a local-first 40-prompt funding workflow library.",
+  "category": "Funding tools",
+  "thumbnail": "/assets/social/portfolio-thumbnail.svg",
+  "repository_intended": "JFeimster/funding-agency-prompt-vault",
+  "production_branch": "main",
+  "deployment_url": null,
+  "registered": false,
+  "status": "local-build"
+}

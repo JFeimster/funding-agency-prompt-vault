@@ -1,0 +1,648 @@
+{
+  "collection": {
+    "id": "business-funding-ai-prompts",
+    "title": "AI Prompts for Business Funding: 15 Useful Templates",
+    "version": "1.0.0",
+    "language": "en-US",
+    "publisher": "Moonshine Capital / Distilled Funding",
+    "source": {
+      "title": "AI Prompts for Business Funding: 15 Useful Templates",
+      "url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding",
+      "sha256": "5dcc21351c9dd02d0accd15d8ae5ac1242b3cb7edf07010f8b6a3a5fbcdbcd29",
+      "artifact": "approved-article.md"
+    },
+    "prompt_count": 15,
+    "master_paragraph_count": 5,
+    "categories": [
+      {
+        "id": "funding-readiness",
+        "title": "Assess Your Business Funding Readiness",
+        "tagline": "Know where you stand.",
+        "prompt_ids": [
+          "BF-001",
+          "BF-002",
+          "BF-003"
+        ]
+      },
+      {
+        "id": "capital-requirements",
+        "title": "Determine How Much Funding Your Business Needs",
+        "tagline": "Size the capital request.",
+        "prompt_ids": [
+          "BF-004",
+          "BF-005",
+          "BF-006"
+        ]
+      },
+      {
+        "id": "business-financials",
+        "title": "Analyze Your Business Financials With AI",
+        "tagline": "Understand the numbers.",
+        "prompt_ids": [
+          "BF-007",
+          "BF-008",
+          "BF-009"
+        ]
+      },
+      {
+        "id": "application-preparation",
+        "title": "Prepare Your Business Loan Application",
+        "tagline": "Prepare the file.",
+        "prompt_ids": [
+          "BF-010",
+          "BF-011",
+          "BF-012"
+        ]
+      },
+      {
+        "id": "financing-evaluation",
+        "title": "Research Lenders and Evaluate Financing Offers",
+        "tagline": "Compare and prepare.",
+        "prompt_ids": [
+          "BF-013",
+          "BF-014",
+          "BF-015"
+        ]
+      }
+    ],
+    "disclaimer": "Educational funding preparation only; verify data, calculations, provider requirements and financing terms with qualified reviewers. No approval predictions, credit decisions, submissions, or external actions. Use anonymized inputs.",
+    "license_status": "Publisher-controlled; owner approved publication of these 15 reviewed templates on the existing consumer sites.",
+    "master_prompt": {
+      "paragraphs": [
+        "Act as my small business funding preparation assistant.",
+        "Business industry: [Industry]\nBusiness model: [Business model]\nBusiness location: [State and country]\nTime in business: [Operating history]\nAverage monthly revenue: [Average monthly revenue amount]\nAverage monthly operating expenses: [Average monthly operating expenses amount]\nAvailable business cash: [Available business cash amount]\nExisting monthly debt obligations: [Existing monthly debt obligations amount]\nPersonal credit range: [Approximate range or unknown]\nBusiness credit profile: [Known information or unknown]\nDesired funding amount: [Desired funding amount]\nIntended use of funds: [Purpose]\nFunding timeline: [Timeline]",
+        "Use this information as context for subsequent funding-related tasks. Distinguish verified facts, assumptions, estimates, and missing information. Ask for clarification when necessary.",
+        "Do not fabricate financial data, lender requirements, approval probabilities, credit scores, or financing offers. Show your calculations and cite current primary sources when external information is required.",
+        "Your role is to help me prepare and evaluate funding options, not to make binding lending decisions or submit applications."
+      ],
+      "variables": [
+        {
+          "key": "industry",
+          "placeholder": "[Industry]",
+          "label": "Industry",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "business_model",
+          "placeholder": "[Business model]",
+          "label": "Business model",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "state_and_country",
+          "placeholder": "[State and country]",
+          "label": "State and country",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "operating_history",
+          "placeholder": "[Operating history]",
+          "label": "Operating history",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "average_monthly_revenue_amount",
+          "placeholder": "[Average monthly revenue amount]",
+          "label": "Average monthly revenue amount",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "average_monthly_operating_expenses_amount",
+          "placeholder": "[Average monthly operating expenses amount]",
+          "label": "Average monthly operating expenses amount",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "available_business_cash_amount",
+          "placeholder": "[Available business cash amount]",
+          "label": "Available business cash amount",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "existing_monthly_debt_obligations_amount",
+          "placeholder": "[Existing monthly debt obligations amount]",
+          "label": "Existing monthly debt obligations amount",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "approximate_range_or_unknown",
+          "placeholder": "[Approximate range or unknown]",
+          "label": "Approximate range or unknown",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "known_information_or_unknown",
+          "placeholder": "[Known information or unknown]",
+          "label": "Known information or unknown",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "desired_funding_amount",
+          "placeholder": "[Desired funding amount]",
+          "label": "Desired funding amount",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "purpose",
+          "placeholder": "[Purpose]",
+          "label": "Purpose",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "timeline",
+          "placeholder": "[Timeline]",
+          "label": "Timeline",
+          "type": "textarea",
+          "required": true
+        }
+      ]
+    }
+  },
+  "prompts": [
+    {
+      "id": "BF-001",
+      "number": 1,
+      "slug": "business-funding-readiness",
+      "title": "Business Funding Readiness",
+      "category": "funding-readiness",
+      "use_case": "Entrepreneurs who are unsure whether they are ready to apply.",
+      "template": "Using my business profile, conduct a preliminary business funding readiness assessment.\n\nEvaluate my revenue stability, operating history, cash flow, existing debt, credit profile, banking activity, documentation readiness, and intended use of funds.\n\nClassify each area as a potential strength, concern, or unknown. Explain why each factor may matter to a lender.\n\nIdentify the five most important issues I should address before applying.\n\nProvide a prioritized action plan and identify the information a financing provider would need to make an actual determination.\n\nDo not assign an approval probability or represent this assessment as lender prequalification.",
+      "variables": [],
+      "expected_output": "A funding readiness report identifying strengths, weaknesses, missing information, and recommended next steps.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-002",
+      "number": 2,
+      "slug": "identifying-funding-eligibility-gaps",
+      "title": "Identifying Funding Eligibility Gaps",
+      "category": "funding-readiness",
+      "use_case": "Business owners who know which financing product they want but are uncertain about the requirements.",
+      "template": "I am considering [funding product] for approximately [amount].\n\nCompare my business profile against the current published eligibility criteria for this financing product or provider: [official source or provider name].\n\nCreate a table showing the requirement, my current status, supporting evidence, information still needed, and recommended corrective action.\n\nSeparate confirmed requirements from general underwriting considerations and requirements that cannot be verified.\n\nPrioritize the gaps by importance and provide a realistic preparation plan. If current criteria are unavailable, tell me what I need to confirm directly with the provider.",
+      "variables": [
+        {
+          "key": "funding_product",
+          "placeholder": "[funding product]",
+          "label": "Funding product",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "amount",
+          "placeholder": "[amount]",
+          "label": "Amount",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "official_source_or_provider_name",
+          "placeholder": "[official source or provider name]",
+          "label": "Official source or provider name",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "A gap analysis showing what appears to be in place and what needs attention before applying.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-003",
+      "number": 3,
+      "slug": "building-business-credit",
+      "title": "Building Business Credit",
+      "category": "funding-readiness",
+      "use_case": "Startups and established businesses with limited commercial credit history.",
+      "template": "Act as a business credit education and planning assistant.\n\nBased on my business entity structure, banking history, existing credit accounts, payment history, and available commercial credit report information, create a 30-, 60-, and 90-day business credit improvement roadmap.\n\nInclude steps for verifying business identity information, correcting legitimate reporting errors, establishing appropriate reporting accounts, maintaining on-time payments, managing existing obligations, and monitoring commercial credit reports.\n\nIdentify which actions require verification with a credit bureau or creditor. Do not assume that a vendor reports to a particular bureau without a current source.\n\nDo not recommend purchasing unnecessary tradelines, disputing accurate information, or guaranteeing score increases.",
+      "variables": [],
+      "expected_output": "A practical business credit building roadmap.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-004",
+      "number": 4,
+      "slug": "calculating-business-funding-needs",
+      "title": "Calculating Business Funding Needs",
+      "category": "capital-requirements",
+      "use_case": "Businesses planning expansion, equipment purchases, inventory orders, or working capital investments.",
+      "template": "Help me calculate the capital required for the following business objective: [describe objective].\n\nMy estimated expenses are [itemized expenses], available cash is [available cash amount], expected incoming cash is [amount and timing], and minimum operating cash reserve is [minimum operating cash reserve amount].\n\nCreate a sources-and-uses-of-funds table identifying one-time expenses, recurring costs, contingency reserves, available internal capital, and the remaining external funding requirement.\n\nCalculate a minimum funding scenario, a target funding scenario, and a contingency scenario. Explain the assumptions behind each.\n\nIdentify expenses that could be deferred, reduced, or funded separately. \n\nDo not invent expense estimates without labeling them as assumptions.",
+      "variables": [
+        {
+          "key": "describe_objective",
+          "placeholder": "[describe objective]",
+          "label": "Describe objective",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "itemized_expenses",
+          "placeholder": "[itemized expenses]",
+          "label": "Itemized expenses",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "available_cash_amount",
+          "placeholder": "[available cash amount]",
+          "label": "Available cash amount",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "amount_and_timing",
+          "placeholder": "[amount and timing]",
+          "label": "Amount and timing",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "minimum_operating_cash_reserve_amount",
+          "placeholder": "[minimum operating cash reserve amount]",
+          "label": "Minimum operating cash reserve amount",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "An itemized funding requirements analysis with a defensible capital request.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-005",
+      "number": 5,
+      "slug": "comparing-business-financing-options",
+      "title": "Comparing Business Financing Options",
+      "category": "capital-requirements",
+      "use_case": "Entrepreneurs deciding between several types of financing.",
+      "template": "Based on my business profile, funding purpose, desired amount, available collateral, and timeline, compare potentially relevant financing options.\n\nConsider conventional business term loans, SBA-backed loans, business lines of credit, equipment financing, invoice financing, and revenue-based financing where appropriate.\n\nCreate a comparison table covering typical use cases, repayment structure, potential qualification considerations, collateral and guarantees, documentation, funding speed, and major risks.\n\nExplain which options appear most relevant to investigate and why others may be unsuitable.\n\nDistinguish loans from receivables purchases and other non-loan financing products. Do not invent current rates, lender offers, or approval criteria. Verify provider-specific information using official sources.",
+      "variables": [],
+      "expected_output": "A financing comparison matrix tailored to your business.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-006",
+      "number": 6,
+      "slug": "debt-affordability-and-repayment-analysis",
+      "title": "Debt Affordability and Repayment Analysis",
+      "category": "capital-requirements",
+      "use_case": "Business owners evaluating whether a new financing obligation is sustainable.",
+      "template": "Assess my business's ability to support a proposed financing obligation.\n\nMonthly cash available for debt service before existing and proposed debt payments: [monthly cash available for debt service]\n\nExisting monthly debt service: [existing monthly debt service]\nProposed financing amount: [proposed financing amount]\nInterest rate or total contractual repayment: [interest rate or total contractual repayment]\nRepayment period and payment frequency: [repayment period and payment frequency]\nRequired operating cash reserve: [required operating cash reserve]\n\nCalculate the proposed payment where sufficient information exists, total monthly debt obligations, estimated debt service coverage ratio, and remaining cash after debt service.\n\nStress-test the results under 10%, 20%, and 30% reductions in cash available for debt service.\n\nIdentify possible repayment pressure, cash reserve concerns, and missing information. Show your formulas and do not treat any calculated ratio as a guaranteed lender qualification threshold.",
+      "variables": [
+        {
+          "key": "monthly_cash_available_for_debt_service",
+          "placeholder": "[monthly cash available for debt service]",
+          "label": "Monthly cash available for debt service",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "existing_monthly_debt_service",
+          "placeholder": "[existing monthly debt service]",
+          "label": "Existing monthly debt service",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "proposed_financing_amount",
+          "placeholder": "[proposed financing amount]",
+          "label": "Proposed financing amount",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "interest_rate_or_total_contractual_repayment",
+          "placeholder": "[interest rate or total contractual repayment]",
+          "label": "Interest rate or total contractual repayment",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "repayment_period_and_payment_frequency",
+          "placeholder": "[repayment period and payment frequency]",
+          "label": "Repayment period and payment frequency",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "required_operating_cash_reserve",
+          "placeholder": "[required operating cash reserve]",
+          "label": "Required operating cash reserve",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "A repayment affordability analysis with downside scenarios.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-007",
+      "number": 7,
+      "slug": "business-cash-flow-analysis",
+      "title": "Business Cash Flow Analysis",
+      "category": "business-financials",
+      "use_case": "Businesses with seasonal revenue, unpredictable deposits, or recurring cash shortages.",
+      "template": "Analyze the following anonymized monthly business cash flow data covering [period]: [insert monthly cash receipts, operating payments, debt payments, beginning cash balances, and ending cash balances].\n\nCalculate average monthly operating cash inflows, operating cash outflows, net cash movement, and changes in cash reserves.\n\nIdentify seasonal patterns, unusual fluctuations, recurring shortages, and potential discrepancies.\n\nSeparate business operating receipts from loan proceeds, owner contributions, and internal account transfers. Flag transactions that cannot be classified confidently.\n\nExplain the potential implications for funding readiness and provide five practical actions to improve cash flow visibility.\n\nDo not classify every bank deposit as revenue or confuse accounting profit with available cash.",
+      "variables": [
+        {
+          "key": "period",
+          "placeholder": "[period]",
+          "label": "Period",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "insert_monthly_cash_receipts_operating_payments_debt_payments_beginning_cash_balances_and_ending_cash_balances",
+          "placeholder": "[insert monthly cash receipts, operating payments, debt payments, beginning cash balances, and ending cash balances]",
+          "label": "Insert monthly cash receipts, operating payments, debt payments, beginning cash balances, and ending cash balances",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "A cash flow trend analysis and prioritized improvement plan.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-008",
+      "number": 8,
+      "slug": "reviewing-business-financial-statements",
+      "title": "Reviewing Business Financial Statements",
+      "category": "business-financials",
+      "use_case": "Business owners preparing profit-and-loss statements, balance sheets, and financial summaries for financing providers.",
+      "template": "Review the following anonymized business financial statements for [reporting period]: [insert profit-and-loss statement, balance sheet, and cash flow statement if available].\n\nSummarize revenue, gross profit, operating expenses, net income, assets, liabilities, and working capital.\n\nCalculate relevant financial ratios when sufficient data exists, showing the underlying formulas.\n\nIdentify inconsistencies, unusual expenses, unexplained changes, potential accounting errors, and questions a lender or accountant may raise.\n\nCreate a concise executive financial summary and a separate list of items requiring professional verification.\n\nDo not alter reported figures, invent missing balances, or present your review as an audit.",
+      "variables": [
+        {
+          "key": "reporting_period",
+          "placeholder": "[reporting period]",
+          "label": "Reporting period",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "insert_profit_and_loss_statement_balance_sheet_and_cash_flow_statement_if_available",
+          "placeholder": "[insert profit-and-loss statement, balance sheet, and cash flow statement if available]",
+          "label": "Insert profit-and-loss statement, balance sheet, and cash flow statement if available",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "A preliminary financial health report and a list of questions for your accountant.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-009",
+      "number": 9,
+      "slug": "financial-projections-and-scenario-planning",
+      "title": "Financial Projections and Scenario Planning",
+      "category": "business-financials",
+      "use_case": "Startups, growing businesses, and entrepreneurs seeking expansion capital.",
+      "template": "Create a 12-month financial projection using the following historical business performance and planning assumptions: [insert historical revenue, expenses, margins, cash balance, growth assumptions, and proposed funding terms].\n\nBuild three scenarios: conservative, base case, and optimistic.\n\nInclude monthly revenue, operating costs, operating profit, estimated cash movements, financing payments, and ending cash balances. Distinguish profit from cash flow and account for collection and payment timing where information is available.\n\nIdentify the break-even point, potential cash shortages, and sensitivity to changes in sales, expenses, and financing costs.\n\nLabel all assumptions clearly. Separate actual historical results from projected results and identify which assumptions need validation.",
+      "variables": [
+        {
+          "key": "insert_historical_revenue_expenses_margins_cash_balance_growth_assumptions_and_proposed_funding_terms",
+          "placeholder": "[insert historical revenue, expenses, margins, cash balance, growth assumptions, and proposed funding terms]",
+          "label": "Insert historical revenue, expenses, margins, cash balance, growth assumptions, and proposed funding terms",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "A three-scenario financial forecast that can be reviewed with an accountant, financing professional, or business adviser.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-010",
+      "number": 10,
+      "slug": "a-business-funding-application-checklist",
+      "title": "a Business Funding Application Checklist",
+      "category": "application-preparation",
+      "use_case": "Entrepreneurs preparing to apply for a business loan or alternative financing.",
+      "template": "Create a document preparation checklist for a business seeking [funding product] from [provider, if known].\nMy business structure is [entity type], time in business is [duration], and funding purpose is [purpose].\nConsider business registration records, ownership information, bank statements, tax returns, financial statements, debt schedules, business plans, collateral documentation, and use-of-funds statements where applicable.\nOrganize the checklist into confirmed requirements, potentially required documents, and items that must be verified with the provider.\nAdd columns for document name, required period, status, responsible person, and next action.\nUse official lender or program guidance when available. Do not present a generic document list as a definitive application requirement.",
+      "variables": [
+        {
+          "key": "funding_product",
+          "placeholder": "[funding product]",
+          "label": "Funding product",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "provider_if_known",
+          "placeholder": "[provider, if known]",
+          "label": "Provider, if known",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "entity_type",
+          "placeholder": "[entity type]",
+          "label": "Entity type",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "duration",
+          "placeholder": "[duration]",
+          "label": "Duration",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "purpose",
+          "placeholder": "[purpose]",
+          "label": "Purpose",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "A customized funding application checklist and document tracker.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-011",
+      "number": 11,
+      "slug": "writing-a-business-plan-for-funding",
+      "title": "Writing a Business Plan for Funding",
+      "category": "application-preparation",
+      "use_case": "Startups, expansion projects, and businesses pursuing financing that requires a formal business plan.",
+      "template": "Act as a business plan writing assistant preparing a lender-oriented business plan.\n\nUse the following verified business information: [insert business description, products, target market, operating history, management experience, competitive position, financial information, and growth strategy].\n\nStructure the plan around an executive summary, company description, market analysis, management and operations, products or services, sales strategy, funding request, financial projections, and repayment strategy.\n\nIdentify missing information before drafting sections that depend on it. \n\nCite credible sources for external market research and distinguish researched facts from estimates.\n\nMake the funding request clear, realistic, and consistent with the financial projections.\n\nDo not fabricate market size, customer traction, management experience, historical revenue, or financial results.",
+      "variables": [
+        {
+          "key": "insert_business_description_products_target_market_operating_history_management_experience_competitive_position_financial_information_and_growth_strategy",
+          "placeholder": "[insert business description, products, target market, operating history, management experience, competitive position, financial information, and growth strategy]",
+          "label": "Insert business description, products, target market, operating history, management experience, competitive position, financial information, and growth strategy",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "A structured business plan draft ready for review and refinement.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-012",
+      "number": 12,
+      "slug": "a-loan-purpose-and-use-of-funds-statement",
+      "title": "a Loan Purpose and Use-of-Funds Statement",
+      "category": "application-preparation",
+      "use_case": "Business owners who need to clearly explain why they are requesting capital.",
+      "template": "Help me prepare a one-page funding request and use-of-funds statement.\n\nRequested amount: [amount]\nBusiness objective: [objective]\nPlanned expenditures: [itemized amounts]\nCapital deployment timeline: [timeline]\nExpected business impact: [measurable goals and assumptions]\nProposed repayment source: [source]\n\nExplain why the capital is needed, how it will be allocated, how it supports the business objective, and how the business intends to support repayment.\n\nInclude an itemized table whose total matches the funding request. Flag any discrepancies or unsupported claims.\n\nUse professional, factual language. Do not exaggerate expected returns or misrepresent the use of funds.",
+      "variables": [
+        {
+          "key": "amount",
+          "placeholder": "[amount]",
+          "label": "Amount",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "objective",
+          "placeholder": "[objective]",
+          "label": "Objective",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "itemized_amounts",
+          "placeholder": "[itemized amounts]",
+          "label": "Itemized amounts",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "timeline",
+          "placeholder": "[timeline]",
+          "label": "Timeline",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "measurable_goals_and_assumptions",
+          "placeholder": "[measurable goals and assumptions]",
+          "label": "Measurable goals and assumptions",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "source",
+          "placeholder": "[source]",
+          "label": "Source",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "A concise funding request that communicates how the capital will be deployed.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-013",
+      "number": 13,
+      "slug": "finding-business-funding-providers",
+      "title": "Finding Business Funding Providers",
+      "category": "financing-evaluation",
+      "use_case": "Entrepreneurs who are ready to research financing providers.",
+      "template": "Research business financing providers that may serve a business with my profile and funding requirements.\n\nFocus on providers offering [product type] to businesses in [location and industry], seeking approximately [amount] within [timeline].\n\nUse current official provider websites and published program information.\n\nCreate a shortlist showing provider name, whether it is a direct lender or intermediary, product type, published eligibility criteria, disclosed financing amounts, application requirements, potential limitations, and official website.\n\nInclude the source URL and date of verification for each provider.\n\nMark unpublished information as unknown. Do not invent approval rates, interest rates, funding timelines, or claims that I qualify.\n\nConclude with questions I should ask each provider before applying.",
+      "variables": [
+        {
+          "key": "product_type",
+          "placeholder": "[product type]",
+          "label": "Product type",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "location_and_industry",
+          "placeholder": "[location and industry]",
+          "label": "Location and industry",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "amount",
+          "placeholder": "[amount]",
+          "label": "Amount",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "timeline",
+          "placeholder": "[timeline]",
+          "label": "Timeline",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "A research-backed financing provider shortlist.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-014",
+      "number": 14,
+      "slug": "comparing-business-loan-offers",
+      "title": "Comparing Business Loan Offers",
+      "category": "financing-evaluation",
+      "use_case": "Business owners evaluating two or more financing offers.",
+      "template": "Compare the following anonymized business financing offers: [insert offer terms].\n\nFor each offer, identify gross financing amount, upfront fees, net proceeds, interest rate or factor rate, total required repayment, payment frequency, repayment term, collateral, personal guarantee, prepayment provisions, default terms, and other material conditions.\n\nCalculate the total scheduled dollar cost, effective net proceeds, and estimated monthly cash flow impact where sufficient data exists.\n\nEstimate annualized financing cost only if the required cash flow and payment timing information is available. Explain the methodology and do not represent an estimate as a legally required APR disclosure.\n\nIdentify hidden costs, ambiguous terms, refinancing risks, potential conflicts between agreements, and questions to ask the provider.\n\nSeparate contractual facts from assumptions and explain the trade-offs between the offers without guaranteeing that either is suitable.",
+      "variables": [
+        {
+          "key": "insert_offer_terms",
+          "placeholder": "[insert offer terms]",
+          "label": "Insert offer terms",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "expected_output": "A financing offer comparison and risk review.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    },
+    {
+      "id": "BF-015",
+      "number": 15,
+      "slug": "preparing-for-a-lender-interview",
+      "title": "Preparing for a Lender Interview",
+      "category": "financing-evaluation",
+      "use_case": "Entrepreneurs preparing for an underwriting call, bank meeting, or financing consultation.",
+      "template": "Simulate a business lender's preliminary underwriting interview using my business profile and funding request.\n\nAsk me one question at a time about my business model, ownership, revenue, profitability, cash flow, existing debt, funding purpose, management experience, customer concentration, and intended repayment source.\n\nAsk relevant follow-up questions when my answers are incomplete, inconsistent, or unsupported.\n\nAfter the interview, provide a summary of strong responses, concerns that require clarification, missing documentation, and areas where I need better preparation.\n\nHelp me communicate accurate answers more clearly without changing the underlying facts.\n\nDo not coach me to conceal liabilities, misrepresent revenue, falsify records, or evade underwriting requirements.",
+      "variables": [],
+      "expected_output": "A mock underwriting interview and preparation report.",
+      "human_review_required": true,
+      "version": "1.0.0",
+      "source_url": "https://www.distilledfunding.com/post/ai-prompts-for-business-funding"
+    }
+  ]
+}

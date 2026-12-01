@@ -1,0 +1,35 @@
+{
+  "collection": "business-funding-ai-prompts",
+  "version": "1.0.0",
+  "source_owner": "JFeimster/ai-agent-arsenal/ai-tools/prompts/business-funding-ai-prompts",
+  "source_repository": "JFeimster/ai-agent-arsenal",
+  "source_path": "ai-tools/prompts/business-funding-ai-prompts",
+  "source_commit": "39a3f837924554b3fa46b945d5a03ff7acee3e3c",
+  "source_commit_url": "https://github.com/JFeimster/ai-agent-arsenal/tree/39a3f837924554b3fa46b945d5a03ff7acee3e3c/ai-tools/prompts/business-funding-ai-prompts",
+  "status": "verified-version-pinned",
+  "package_directory": "data/packages/business-funding-ai-prompts",
+  "source_files_sha256": {
+    "collection.json": "cc8ba46886bed4938c3d330c201d6b25f66ef74ac97a85cf080d3e29fd7b70ad",
+    "prompts.json": "6e65ad47f5e1c1d8d9fa0af699c3c4f0251d3bacd52e21060bea0b0ee0550d87",
+    "prompts.schema.json": "039c863e1d97027e1fc9ae99847ad366a87614a9884abc548e2318d455937261",
+    "master-prompt.md": "c64322133933b01ce8181b44d81d7ec84316c80d3196bfc9d3bf5909cfa97c22",
+    "workflows.json": "60288416a1dfe53b68ea6c8c5f4ad783bee931a528343ff8ef9617f5b8540f38",
+    "approved-article.md": "5dcc21351c9dd02d0accd15d8ae5ac1242b3cb7edf07010f8b6a3a5fbcdbcd29"
+  },
+  "package_artifacts_sha256": {
+    "data/packages/business-funding-ai-prompts/collection.json": "cc8ba46886bed4938c3d330c201d6b25f66ef74ac97a85cf080d3e29fd7b70ad",
+    "data/packages/business-funding-ai-prompts/prompts.json": "6e65ad47f5e1c1d8d9fa0af699c3c4f0251d3bacd52e21060bea0b0ee0550d87",
+    "data/packages/business-funding-ai-prompts/prompts.schema.json": "039c863e1d97027e1fc9ae99847ad366a87614a9884abc548e2318d455937261",
+    "data/packages/business-funding-ai-prompts/master-prompt.md": "c64322133933b01ce8181b44d81d7ec84316c80d3196bfc9d3bf5909cfa97c22",
+    "data/packages/business-funding-ai-prompts/workflows.json": "60288416a1dfe53b68ea6c8c5f4ad783bee931a528343ff8ef9617f5b8540f38",
+    "data/packages/business-funding-ai-prompts/provenance.json": "aad0cd506380c33b845a91881d3e331cd12319b930db5a17773a50b929c97a04"
+  },
+  "consumer_artifacts_sha256": {
+    "src/data/collections/business-funding-ai-prompts/registry.json": "6e65ad47f5e1c1d8d9fa0af699c3c4f0251d3bacd52e21060bea0b0ee0550d87",
+    "src/data/collections/business-funding-ai-prompts/workflows.json": "60288416a1dfe53b68ea6c8c5f4ad783bee931a528343ff8ef9617f5b8540f38"
+  },
+  "registry_sha256": "6e65ad47f5e1c1d8d9fa0af699c3c4f0251d3bacd52e21060bea0b0ee0550d87",
+  "workflows_sha256": "60288416a1dfe53b68ea6c8c5f4ad783bee931a528343ff8ef9617f5b8540f38",
+  "source_artifact_path": "approved-article.md",
+  "approved_article_sha256": "5dcc21351c9dd02d0accd15d8ae5ac1242b3cb7edf07010f8b6a3a5fbcdbcd29"
+}

@@ -1,0 +1,84 @@
+{
+  "version": "1.0.0",
+  "workflows": [
+    {
+      "id": "expansion-financing-preparation",
+      "title": "Commercial funding preparation workflow",
+      "source_url": "https://www.distilledfunding.com/post/chatgpt-prompts-for-loan-brokers",
+      "scenario": "Fictional established equipment repair business exploring $75,000 in expansion financing.",
+      "execution_mode": "manual-reviewed",
+      "steps": [
+        {
+          "order": 1,
+          "prompt_id": "LB-001",
+          "stage": "Opportunity identification",
+          "deliverable": "Industry funding scenarios",
+          "human_review_required": true
+        },
+        {
+          "order": 2,
+          "prompt_id": "LB-006",
+          "stage": "Initial discovery",
+          "deliverable": "Discovery questionnaire",
+          "human_review_required": true
+        },
+        {
+          "order": 3,
+          "prompt_id": "LB-007",
+          "stage": "Intake processing",
+          "deliverable": "Structured business summary",
+          "human_review_required": true
+        },
+        {
+          "order": 4,
+          "prompt_id": "LB-011",
+          "stage": "Documentation",
+          "deliverable": "Document checklist",
+          "human_review_required": true
+        },
+        {
+          "order": 5,
+          "prompt_id": "LB-012",
+          "stage": "Information review",
+          "deliverable": "Financial overview",
+          "human_review_required": true
+        },
+        {
+          "order": 6,
+          "prompt_id": "LB-015",
+          "stage": "File quality control",
+          "deliverable": "Missing-information report",
+          "human_review_required": true
+        },
+        {
+          "order": 7,
+          "prompt_id": "LB-017",
+          "stage": "Provider research",
+          "deliverable": "Product research questions",
+          "human_review_required": true
+        },
+        {
+          "order": 8,
+          "prompt_id": "LB-018",
+          "stage": "Submission preparation",
+          "deliverable": "Draft lender summary",
+          "human_review_required": true
+        },
+        {
+          "order": 9,
+          "prompt_id": "LB-021",
+          "stage": "Client communication",
+          "deliverable": "Document request email",
+          "human_review_required": true
+        },
+        {
+          "order": 10,
+          "prompt_id": "LB-024",
+          "stage": "Ongoing management",
+          "deliverable": "Pipeline task report",
+          "human_review_required": true
+        }
+      ]
+    }
+  ]
+}

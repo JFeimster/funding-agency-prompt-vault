@@ -1,0 +1,13 @@
+import { readFileSync } from 'node:fs';
+const broker=JSON.parse(readFileSync('src/data/registry.json','utf8'));
+const funding=JSON.parse(readFileSync('src/data/collections/business-funding-ai-prompts/registry.json','utf8'));
+const brokerFlows=JSON.parse(readFileSync('src/data/workflows.json','utf8'));
+const fundingFlows=JSON.parse(readFileSync('src/data/collections/business-funding-ai-prompts/workflows.json','utf8'));
+const all=[...broker.prompts,...funding.prompts];
+const groups=[...broker.collection.categories,...funding.collection.categories];
+const routes=['/','/prompts','/builder','/master-prompt','/workflows','/my-stack','/my-stack/favorites','/my-stack/collections','/my-stack/recent','/resources','/resources/playbooks','/resources/skills','/resources/tools','/embed','/getting-started','/about','/privacy','/terms',...all.map(p=>`/prompts/${p.slug}`),'/collections/loan-broker-ai-playbook','/collections/business-funding',...brokerFlows.workflows.map(w=>`/workflows/${w.id}`),...fundingFlows.workflows.map(w=>`/workflows/${w.id}`),...Object.entries({'prospecting-marketing':['prospecting'],'qualification-discovery':['borrower-intake','funding-readiness'],'funding-education-objections':['capital-requirements','financing-evaluation'],'follow-up-retention':['pipeline'],'agency-operations':['financial-analysis','business-financials','application-preparation','lender-submissions']}).filter(([,ids])=>ids.some(id=>groups.some(c=>c.id===id))).map(([slug])=>`/categories/${slug}`)];
+if(new Set(routes).size!==routes.length)throw Error('Duplicate route');
+if(routes.some(x=>x.includes('funding-agency-vault')))throw Error('Reserved collection is public');
+const app=readFileSync('src/App.tsx','utf8');
+for(const pattern of ['path="/prompts/:slug"','path="/collections/:slug"','path="/categories/:slug"','path="/workflows/:slug"','path="*"'])if(!app.includes(pattern))throw Error(`Missing route handler ${pattern}`);
+console.log(`Validated ${routes.length} concrete routes, ${all.length} prompt dossiers, ${brokerFlows.workflows.length+fundingFlows.workflows.length} workflow details, and reserved collection exclusion.`);

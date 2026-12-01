@@ -1,0 +1,3 @@
+# CAPITAL AMMO design system
+
+Primary visual reference: `capital-ammo-reference.svg`; supporting prototype: `Capital-Ammo-Design-Prototype.html`. Signature layout: black mission rail, cream library, paper Forge with cobalt header, dark live preview and yellow copy action. Colors: ink `#121212`, paper `#fffdf8`, cream `#f4efe6`, signal yellow `#ffd100`, cobalt `#2149df`, orange `#ff5b2d`, lime `#c6ff4a`. Display: Archivo Black; body: DM Sans; metadata: monospace. Use hard borders, offset shadows, compact controls and editorial scale. No gradients, decorative photography or rounded dashboard cards.

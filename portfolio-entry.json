@@ -6,7 +6,11 @@
   "thumbnail": "/assets/social/portfolio-thumbnail.svg",
   "repository_intended": "JFeimster/funding-agency-prompt-vault",
   "production_branch": "main",
-  "deployment_url": null,
+  "deployment_url": "https://funding-agency-prompt-vault.vercel.app/",
+  "screenshots": {
+    "desktop": "/assets/screenshots/vault-desktop.png",
+    "mobile": "/assets/screenshots/vault-mobile.png"
+  },
   "registered": false,
-  "status": "local-build"
+  "status": "deployed"
 }

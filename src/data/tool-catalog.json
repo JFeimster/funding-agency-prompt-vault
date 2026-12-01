@@ -137,10 +137,10 @@
   {
     "id": "prompt-converter",
     "title": "Prompt Converter",
-    "description": "Convert text to Markdown, JSON or plain text without changing its meaning.",
+    "description": "Convert text to Markdown, JSON, YAML, XML or plain text without changing its meaning.",
     "fields": [
       "Prompt",
-      "Format (json, markdown or text)"
+      "Format (json, markdown, yaml, xml or text)"
     ]
   },
   {

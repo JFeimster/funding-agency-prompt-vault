@@ -1,0 +1,109 @@
+[
+  {
+    "id": "funding-agency-vault",
+    "title": "Funding Agency Vault",
+    "packs": [],
+    "category": "",
+    "description": "All 305 broker-growth prompts."
+  },
+  {
+    "id": "agency-launch",
+    "title": "Agency Launch",
+    "packs": [
+      "agency-starter-kit"
+    ],
+    "category": "launch-positioning",
+    "description": "Positioning, startup planning and launch."
+  },
+  {
+    "id": "lead-generation",
+    "title": "Lead Generation",
+    "packs": [
+      "agency-marketing",
+      "cold-calling",
+      "linkedin-outreach"
+    ],
+    "category": "prospecting-marketing",
+    "description": "Find and contact prospective clients."
+  },
+  {
+    "id": "cold-outreach",
+    "title": "Cold Outreach",
+    "packs": [
+      "cold-email",
+      "cold-calling",
+      "linkedin-outreach"
+    ],
+    "category": "",
+    "description": "Email, telephone and direct messaging."
+  },
+  {
+    "id": "underwriting",
+    "title": "Preliminary Deal Analysis",
+    "packs": [
+      "client-discovery"
+    ],
+    "category": "qualification-discovery",
+    "description": "Gather and organize financial facts; not a credit decision."
+  },
+  {
+    "id": "referral-partners",
+    "title": "Referral Partners",
+    "packs": [
+      "partner-recruitment",
+      "affiliate-growth"
+    ],
+    "category": "referrals-partnerships",
+    "description": "Build and support referral relationships."
+  },
+  {
+    "id": "agency-automation",
+    "title": "Agency Automation",
+    "packs": [
+      "crm-automation",
+      "agency-sops"
+    ],
+    "category": "",
+    "description": "Design reliable agency processes."
+  },
+  {
+    "id": "content-marketing",
+    "title": "Content Marketing",
+    "packs": [
+      "social-media",
+      "agency-marketing"
+    ],
+    "category": "",
+    "description": "Create and distribute useful funding content."
+  },
+  {
+    "id": "business-credit",
+    "title": "Business Credit",
+    "packs": [],
+    "category": "",
+    "description": "Business credit education and preparation."
+  },
+  {
+    "id": "acquisition-financing",
+    "title": "Acquisition Financing",
+    "packs": [],
+    "category": "",
+    "description": "General financing preparation applicable to acquisitions; specialist templates will follow."
+  },
+  {
+    "id": "finops",
+    "title": "Financial Operations",
+    "packs": [],
+    "category": "",
+    "description": "Cash flow, projections and financial information."
+  },
+  {
+    "id": "compliance",
+    "title": "Responsible Funding Practices",
+    "packs": [
+      "ethical-funding"
+    ],
+    "category": "compliance-ethics",
+    "description": "Transparent communications and responsible practices."
+  }
+]

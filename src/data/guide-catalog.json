@@ -54,5 +54,75 @@
     "summary": "Portable files let you reuse work across tools without requiring a connected AI provider.",
     "steps": "Export Markdown for instructions, JSON for structured records, and TXT for simple copy. Review any generated skill or agent specification before installing.",
     "link": "/tools/skill-builder"
+  },
+  {
+    "id": "prompt-engineering",
+    "title": "Practical Prompt Engineering",
+    "summary": "Turn an unclear request into a repeatable task contract.",
+    "steps": "Write the desired artifact first. Specify audience, source facts, role, format and constraints. Use variables for changing inputs. Test with two contrasting scenarios and inspect unsupported claims.",
+    "link": "/tools/prompt-optimizer"
+  },
+  {
+    "id": "context-engineering",
+    "title": "Context Engineering",
+    "summary": "Supply the smallest relevant set of trustworthy facts for each task.",
+    "steps": "Separate reusable company facts from case-specific facts. Record dates and sources. Exclude credentials and unnecessary client identifiers. Mark unknowns. Save a profile and refresh it before reuse.",
+    "link": "/workspace/profiles"
+  },
+  {
+    "id": "build-an-ai-funding-agency",
+    "title": "Build an AI Funding Agency",
+    "summary": "Establish repeatable acquisition, discovery, education and follow-up systems.",
+    "steps": "Choose one customer segment and offer. Map the current workflow. Define inputs, outputs and owners. Create a manual prompt stack. Track response and completion rates. Automate only proven steps with permission.",
+    "link": "/workflows/agency-launch"
+  },
+  {
+    "id": "ai-agents",
+    "title": "AI Agents for Funding Professionals",
+    "summary": "Define an agent around one bounded job rather than unrestricted autonomy.",
+    "steps": "Specify its mission, permitted inputs, allowed tools, output schema and escalation cases. Use example cases. Never infer available integrations or funding approvals. Export a draft specification and test manually.",
+    "link": "/tools/agent-builder"
+  },
+  {
+    "id": "ai-skills",
+    "title": "Reusable AI Skills",
+    "summary": "Package a repeatable procedure as portable instructions.",
+    "steps": "Choose a narrow capability. Write SKILL.md with name, description, inputs, procedure and output. Include examples and limitations. Check the target platform's current installation requirements.",
+    "link": "/tools/skill-builder"
+  },
+  {
+    "id": "mcp",
+    "title": "Model Context Protocol",
+    "summary": "MCP connects compatible AI clients with authorized external tools and resources.",
+    "steps": "Identify the actual provider and documented transport. Confirm permissions and tenant scope. Use a known command or URL. Review a configuration draft; verify compatibility in the destination client. Do not paste credentials into the Vault.",
+    "link": "/tools/mcp-config-builder"
+  },
+  {
+    "id": "automation",
+    "title": "Agency Automation",
+    "summary": "Automate repetitive steps only after defining triggers, permissions and failure behavior.",
+    "steps": "Map inputs and outputs. Identify event triggers, duplicate handling and error recovery. Use manual confirmation for sending, applications or account changes. Test with synthetic data before activating.",
+    "link": "/collections/agency-automation"
+  },
+  {
+    "id": "chatgpt",
+    "title": "Using ChatGPT",
+    "summary": "Use Vault templates in a separate ChatGPT conversation or compatible workspace.",
+    "steps": "Choose a prompt, fill the variables and copy the assembled text. Supply authorized facts. Ask for a structured deliverable. Review output before use. The Vault does not call ChatGPT directly.",
+    "link": "/builder"
+  },
+  {
+    "id": "claude",
+    "title": "Using Claude",
+    "summary": "Reuse exported instructions and context in a compatible Claude workspace.",
+    "steps": "Export Markdown or plain text. Attach only relevant authorized information. Adapt project instructions to the destination environment. Test with a synthetic example and review claims. No Claude connection is active.",
+    "link": "/tools/instruction-builder"
+  },
+  {
+    "id": "gemini",
+    "title": "Using Gemini",
+    "summary": "Transfer structured prompts and reusable context to a compatible Gemini experience.",
+    "steps": "Choose an output format, copy the prompt and supply relevant data. Confirm the destination's file and tool capabilities independently. Inspect results for accuracy. The Vault does not execute Gemini.",
+    "link": "/tools/prompt-generator"
   }
 ]

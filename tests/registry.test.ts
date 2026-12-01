@@ -4,7 +4,7 @@ import { substitute,assemble } from '../src/lib/assemble';
 import { searchPrompts } from '../src/lib/search';
 
 describe('canonical inventory',()=>{
- it('preserves canonical ids and includes expansion',()=>{expect(prompts).toHaveLength(345);expect(new Set(prompts.map(p=>p.id)).size).toBe(345);expect(new Set(prompts.map(p=>p.slug)).size).toBe(345);expect(prompts.filter(p=>p.id.startsWith('LB-'))).toHaveLength(25);expect(prompts.filter(p=>p.id.startsWith('BF-'))).toHaveLength(15);expect(collections).toHaveLength(22);expect(categories).toHaveLength(8);expect(workflows).toHaveLength(12);expect(prompts.every(p=>p.human_review_required&&p.source_url&&p.template)).toBe(true);});
+ it('preserves canonical ids and includes expansion',()=>{expect(prompts).toHaveLength(345);expect(new Set(prompts.map(p=>p.id)).size).toBe(345);expect(new Set(prompts.map(p=>p.slug)).size).toBe(345);expect(prompts.filter(p=>p.id.startsWith('LB-'))).toHaveLength(25);expect(prompts.filter(p=>p.id.startsWith('BF-'))).toHaveLength(15);expect(collections).toHaveLength(34);expect(categories).toHaveLength(8);expect(workflows).toHaveLength(12);expect(prompts.every(p=>p.human_review_required&&p.source_url&&p.template)).toBe(true);});
  it('keeps all workflow references in the registry',()=>{expect(workflows.every(w=>w.execution_mode==='manual-reviewed'&&w.steps.every(s=>findPrompt(s.prompt_id)&&s.human_review_required))).toBe(true);});
 });
 describe('prompt work',()=>{

@@ -1,3 +1,4 @@
+import topics from '../data/topic-collections.json';
 import expansion from '../data/arsenal-expansion.json';
 import broker from '../data/registry.json';
 import funding from '../data/collections/business-funding-ai-prompts/registry.json';
@@ -12,8 +13,16 @@ const packages = [broker, funding];
 const canonicalCollections = packages.map(p => ({ ...p.collection, slug: p.collection.id === 'business-funding-ai-prompts' ? 'business-funding' : p.collection.id }));
 export const prompts: Prompt[] = [...packages.flatMap(p => p.prompts.map(item => ({ ...item, collection: p.collection.id }))), ...expansion.prompts];
 export const hubs = expansion.groups;
-export const collections = [...canonicalCollections, ...expansion.packs.map(p => ({id:p.id,slug:p.id,title:p.title,version:'1.0.0',prompt_count:prompts.filter(x=>x.collection_ids?.includes(p.id)).length}))];
-export const inCollection = (p:Prompt,id:string) => p.collection===id || !!p.collection_ids?.includes(id);
+export const inCollection = (p:Prompt,id:string):boolean => {
+ if(p.collection===id||p.collection_ids?.includes(id))return true;
+ const t=topics.find(x=>x.id===id);if(!t)return false;
+ if(id==='funding-agency-vault')return p.collection==='broker-growth-vault';
+ if(id==='business-credit')return /business credit|tradeline|credit profile/i.test(p.title+' '+p.original_template+' '+p.template);
+ if(id==='acquisition-financing')return ['BF-004','BF-005','BF-009','BF-010','BF-011','BF-012','LB-009','LB-016','LB-018','LB-019'].includes(p.id);
+ if(id==='finops')return /cash.flow|financial statement|financial ratio|financial projection|bank statement|repayment analysis|cash flow/i.test(p.title+' '+p.use_case);
+ return t.packs.some(k=>p.collection_ids?.includes(k))||!!t.category&&p.category===t.category;
+};
+export const collections = [...canonicalCollections, ...expansion.packs.map(p=>({id:p.id,slug:p.id,title:p.title,version:'1.0.0',prompt_count:prompts.filter(x=>inCollection(x,p.id)).length})),...topics.map(p=>({id:p.id,slug:p.id,title:p.title,version:'1.0.0',prompt_count:prompts.filter(x=>inCollection(x,p.id)).length,description:p.description}))];
 export const hubMap:Record<string,string[]> = {'launch-positioning':['launch-positioning'],'prospecting-marketing':['prospecting-marketing','prospecting'],'referrals-partnerships':['referrals-partnerships'],'qualification-discovery':['qualification-discovery','borrower-intake','funding-readiness'],'funding-education-objections':['funding-education-objections','capital-requirements','financing-evaluation'],'follow-up-retention':['follow-up-retention','pipeline'],'agency-operations':['agency-operations','financial-analysis','business-financials','application-preparation','lender-submissions'],'compliance-ethics':['compliance-ethics']};
 export const categories: Category[] = hubs.map(h=>({id:h.id,title:h.title,tagline:h.title,prompt_ids:prompts.filter(p=>hubMap[h.id].includes(p.category)).map(p=>p.id),collection:'broker-growth-vault'}));
 const stackSpecs = [["agency-launch","Agency Launch Stack",[3,88,81,35,23]],["lead-to-funded","Lead-to-Funded Stack",[94,93,133,113,106]],["referral-partner","Referral Partner Stack",[43,55,215,42,220]],["agency-automation","Agency Automation Stack",[54,24,209,232,46]],["cold-email-campaign","Cold Email Campaign",[10,90,200,277]],["broker-recruiting","Broker Recruiting Stack",[280,33,64,75,70]],["client-renewal","Client Renewal Stack",[28,195,247,272]],["content-production","Content Production Stack",[204,101,127,129,125]],["deal-qualification","Deal Qualification Stack",[91,93,133,53,288]],["professional-communication","Professional Communication Stack",[92,217,226,61,263]]] as [string,string,number[]][];
